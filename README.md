@@ -21,28 +21,28 @@ For more information about the above compiled landscape for 2025, please refer t
 
 ### Relational DBMS
 
-* [Supabase](https://github.com/supabase/supabase) ⭐ 115,518 | 🐛 1,364 | 🌐 TypeScript | 📅 2026-11-29 - An open source Firebase alternative
-* [PostgreSQL](https://github.com/postgres/postgres) ⭐ 22,988 | 🐛 0 | 🌐 C | 📅 2026-11-28 - Advanced object-relational database management system
-* [MySQL](https://github.com/mysql/mysql-server) ⭐ 12,535 | 🐛 151 | 🌐 C++ | 📅 2026-11-26 - One of the most popular open Source Databases
-* [SQlite](https://github.com/sqlite/sqlite) ⭐ 11,180 | 🐛 26 | 🌐 C | 📅 2026-11-29 - Most popular embedded database engine
-* [MariaDB](https://github.com/MariaDB/server) ⭐ 8,668 | 🐛 668 | 🌐 C++ | 📅 2026-11-28 - A popular MySQL server fork
+* [Supabase](https://github.com/supabase/supabase) ⭐ 115,629 | 🐛 1,364 | 🌐 TypeScript | 📅 2026-11-30 - An open source Firebase alternative
+* [PostgreSQL](https://github.com/postgres/postgres) ⭐ 23,004 | 🐛 0 | 🌐 C | 📅 2026-11-29 - Advanced object-relational database management system
+* [MySQL](https://github.com/mysql/mysql-server) ⭐ 12,535 | 🐛 152 | 🌐 C++ | 📅 2026-11-26 - One of the most popular open Source Databases
+* [SQlite](https://github.com/sqlite/sqlite) ⭐ 11,192 | 🐛 26 | 🌐 C | 📅 2026-11-29 - Most popular embedded database engine
+* [MariaDB](https://github.com/MariaDB/server) ⭐ 8,672 | 🐛 673 | 🌐 C++ | 📅 2026-11-29 - A popular MySQL server fork
 
 ### Distributed SQL DBMS
 
-* [TiDB](https://github.com/pingcap/tidb) ⭐ 40,787 | 🐛 7,888 | 🌐 Go | 📅 2026-11-28 - A cloud-native, distributed, MySQL-Compatible database
-* [CockroachDB](https://github.com/cockroachdb/cockroach) ⭐ 32,643 | 🐛 7,731 | 🌐 Go | 📅 2026-11-18 - A cloud-native distributed SQL database
-* [Neon](https://github.com/neondatabase/neon) ⭐ 23,428 | 🐛 591 | 🌐 Rust | 📅 2026-08-31 - A serverless open-source alternative to AWS Aurora Postgres
-* [ShardingSphere](https://github.com/apache/shardingsphere) ⭐ 20,841 | 🐛 261 | 🌐 Java | 📅 2026-11-28 - A Distributed SQL transaction & query engine
-* [Citus](https://github.com/citusdata/citus) ⭐ 12,876 | 🐛 499 | 🌐 C | 📅 2026-11-28 - A popular distributed PostgreSQL as an extension
-* [YugabyteDB](https://github.com/yugabyte/yugabyte-db) ⭐ 10,680 | 🐛 9,997 | 🌐 C | 📅 2026-11-29 - A cloud-native distributed SQL database
+* [TiDB](https://github.com/pingcap/tidb) ⭐ 40,792 | 🐛 7,903 | 🌐 Go | 📅 2026-11-30 - A cloud-native, distributed, MySQL-Compatible database
+* [CockroachDB](https://github.com/cockroachdb/cockroach) ⭐ 32,647 | 🐛 7,734 | 🌐 Go | 📅 2026-11-18 - A cloud-native distributed SQL database
+* [Neon](https://github.com/neondatabase/neon) ⭐ 23,443 | 🐛 591 | 🌐 Rust | 📅 2026-08-31 - A serverless open-source alternative to AWS Aurora Postgres
+* [ShardingSphere](https://github.com/apache/shardingsphere) ⭐ 20,843 | 🐛 262 | 🌐 Java | 📅 2026-11-29 - A Distributed SQL transaction & query engine
+* [Citus](https://github.com/citusdata/citus) ⭐ 12,876 | 🐛 497 | 🌐 C | 📅 2026-11-29 - A popular distributed PostgreSQL as an extension
+* [YugabyteDB](https://github.com/yugabyte/yugabyte-db) ⭐ 10,679 | 🐛 10,011 | 🌐 C | 📅 2026-11-30 - A cloud-native distributed SQL database
 * [OceanBase](https://github.com/oceanbase/oceanbase) ⭐ 10,446 | 🐛 614 | 🌐 C++ | 📅 2026-11-27 - A scalable distributed relational database
-* [CrateDB](https://github.com/crate/crate) ⭐ 4,459 | 🐛 336 | 🌐 Java | 📅 2026-11-28 - A distributed and scalable PostgreSQL-compatible SQL database
+* [CrateDB](https://github.com/crate/crate) ⭐ 4,459 | 🐛 343 | 🌐 Java | 📅 2026-11-28 - A distributed and scalable PostgreSQL-compatible SQL database
 
 ### Cache Store
 
-* [Redis](https://github.com/redis/redis) ⭐ 77,678 | 🐛 3,159 | 🌐 C | 📅 2026-11-28 - A popular key-value based cache store
-* [Dragonfly](https://github.com/dragonflydb/dragonfly) ⭐ 31,959 | 🐛 195 | 🌐 C++ | 📅 2026-11-28 - A modern cache store compatible with Redis and Memcached APIs
-* [Memcached](https://github.com/memcached/memcached) ⭐ 14,316 | 🐛 144 | 🌐 C | 📅 2026-11-28 - A high performance multithreadedkey-value cache store
+* [Redis](https://github.com/redis/redis) ⭐ 77,786 | 🐛 3,163 | 🌐 C | 📅 2026-11-28 - A popular key-value based cache store
+* [Dragonfly](https://github.com/dragonflydb/dragonfly) ⭐ 31,963 | 🐛 192 | 🌐 C++ | 📅 2026-11-28 - A modern cache store compatible with Redis and Memcached APIs
+* [Memcached](https://github.com/memcached/memcached) ⭐ 14,316 | 🐛 145 | 🌐 C | 📅 2026-11-28 - A high performance multithreadedkey-value cache store
 
 ### In-memory SQL Database
 
@@ -52,117 +52,117 @@ For more information about the above compiled landscape for 2025, please refer t
 
 ### Document Store
 
-* [MongoDB](https://github.com/mongodb/mongo) ⭐ 28,746 | 🐛 52 | 🌐 C++ | 📅 2026-11-27 - A cross-platform, document-oriented NoSQL database
-* [RethinkDB](https://github.com/rethinkdb/rethinkdb) ⭐ 27,016 | 🐛 1,336 | 🌐 C++ | 📅 2026-11-16 | ⚠️ Inactive | - A distributed document-oriented database for real-time applications
-* [LowDB](https://github.com/typicode/lowdb) ⭐ 22,577 | 🐛 20 | 🌐 JavaScript | 📅 2026-03-27 | ⚠️ Inactive | - A simple and fast JSON database
-* [FerretDB](https://github.com/FerretDB/FerretDB) ⭐ 11,115 | 🐛 456 | 🌐 Go | 📅 2026-11-20 - A truly Open Source MongoDB alternative!
-* [CouchDB](https://github.com/apache/couchdb) ⭐ 7,021 | 🐛 373 | 🌐 Erlang | 📅 2026-11-29 - A Scalable document-oriented NoSQL database
-* [RavenDB](https://github.com/ravendb/ravendb) ⭐ 4,024 | 🐛 72 | 🌐 C# | 📅 2026-11-28 - An ACID NoSQL document database
+* [MongoDB](https://github.com/mongodb/mongo) ⭐ 28,754 | 🐛 52 | 🌐 C++ | 📅 2026-11-29 - A cross-platform, document-oriented NoSQL database
+* [RethinkDB](https://github.com/rethinkdb/rethinkdb) ⭐ 27,015 | 🐛 1,336 | 🌐 C++ | 📅 2026-11-16 | ⚠️ Inactive | - A distributed document-oriented database for real-time applications
+* [LowDB](https://github.com/typicode/lowdb) ⭐ 22,577 | 🐛 20 | 🌐 JavaScript | 📅 2026-11-30 | ⚠️ Inactive | - A simple and fast JSON database
+* [FerretDB](https://github.com/FerretDB/FerretDB) ⭐ 11,116 | 🐛 456 | 🌐 Go | 📅 2026-11-20 - A truly Open Source MongoDB alternative!
+* [CouchDB](https://github.com/apache/couchdb) ⭐ 7,022 | 🐛 372 | 🌐 Erlang | 📅 2026-11-29 - A Scalable document-oriented NoSQL database
+* [RavenDB](https://github.com/ravendb/ravendb) ⭐ 4,024 | 🐛 73 | 🌐 C# | 📅 2026-11-28 - An ACID NoSQL document database
 * [Couchbase](https://github.com/couchbase) - A modern cloud-native NoSQL distributed database
 
 ### NoSQL Multi-model
 
-* [SurrealDB](https://github.com/surrealdb/surrealdb) ⭐ 33,372 | 🐛 446 | 🌐 Rust | 📅 2026-11-17 - A scalable, distributed, collaborative, document-graph database
-* [ArrangoDB](https://github.com/arangodb/arangodb) ⭐ 14,303 | 🐛 851 | 🌐 C++ | 📅 2026-11-28 - A Multi-model database with flexible data models for documents, graphs, and key-values
-* [EdgeDB](https://github.com/edgedb/edgedb) ⭐ 14,190 | 🐛 947 | 🌐 Python | 📅 2025-12-24 - A graph-relational database with declarative schema
+* [SurrealDB](https://github.com/surrealdb/surrealdb) ⭐ 33,380 | 🐛 446 | 🌐 Rust | 📅 2026-11-17 - A scalable, distributed, collaborative, document-graph database
+* [ArrangoDB](https://github.com/arangodb/arangodb) ⭐ 14,305 | 🐛 851 | 🌐 C++ | 📅 2026-11-29 - A Multi-model database with flexible data models for documents, graphs, and key-values
+* [EdgeDB](https://github.com/edgedb/edgedb) ⭐ 14,189 | 🐛 947 | 🌐 Python | 📅 2025-12-24 - A graph-relational database with declarative schema
 * [OrientDB](https://github.com/orientechnologies/orientdb) ⭐ 5,003 | 🐛 419 | 🌐 Java | 📅 2026-11-25 - A Multi-model DBMS supporting Graph, Document, Reactive, Full-Text and Geospatial models
 
 ### Graph Database
 
-* [Dgraph](https://github.com/dgraph-io/dgraph) ⭐ 21,845 | 🐛 124 | 🌐 Go | 📅 2026-11-20 - A horizontally scalable and distributed GraphQL database with a graph backend
-* [Neo4j](https://github.com/neo4j/neo4j) ⭐ 17,505 | 🐛 260 | 🌐 Java | 📅 2026-11-23 - A high performance leading graph database
-* [Cayley](https://github.com/cayleygraph/cayley) ⭐ 15,068 | 🐛 93 | 🌐 Go | 📅 2026-08-27 | ⚠️ Inactive | - Inspired by the graph database behind Google's Knowledge Graph
-* [NebulaGraph](https://github.com/vesoft-inc/nebula) ⭐ 12,478 | 🐛 702 | 🌐 C++ | 📅 2026-09-08 - A distributed, horizontal scalability, fast open-source graph database
-* [FalkorDB](https://github.com/FalkorDB/falkordb) ⭐ 10,571 | 🐛 883 | 🌐 Rust | 📅 2026-11-29 - A graph database that uses GraphBLAS under the hood, tailored for LLMs
+* [Dgraph](https://github.com/dgraph-io/dgraph) ⭐ 21,846 | 🐛 124 | 🌐 Go | 📅 2026-11-20 - A horizontally scalable and distributed GraphQL database with a graph backend
+* [Neo4j](https://github.com/neo4j/neo4j) ⭐ 17,511 | 🐛 262 | 🌐 Java | 📅 2026-11-23 - A high performance leading graph database
+* [Cayley](https://github.com/cayleygraph/cayley) ⭐ 15,067 | 🐛 93 | 🌐 Go | 📅 2026-08-27 | ⚠️ Inactive | - Inspired by the graph database behind Google's Knowledge Graph
+* [NebulaGraph](https://github.com/vesoft-inc/nebula) ⭐ 12,480 | 🐛 702 | 🌐 C++ | 📅 2026-09-08 - A distributed, horizontal scalability, fast open-source graph database
+* [FalkorDB](https://github.com/FalkorDB/falkordb) ⭐ 10,571 | 🐛 894 | 🌐 Rust | 📅 2026-11-30 - A graph database that uses GraphBLAS under the hood, tailored for LLMs
 * [JunasGraph](https://github.com/JanusGraph/janusgraph) ⭐ 5,869 | 🐛 586 | 🌐 Java | 📅 2026-10-28 - A highly scalable distributed graph database
-* [Apache Age](https://github.com/apache/age) ⭐ 4,957 | 🐛 274 | 🌐 C | 📅 2026-11-23 - A graph database as an extension to PostgreSQL
-* [HugeGraph](https://github.com/apache/incubator-hugegraph) ⭐ 3,215 | 🐛 384 | 🌐 Java | 📅 2026-11-19 - A fast-speed and highly-scalable graph database
+* [Apache Age](https://github.com/apache/age) ⭐ 4,958 | 🐛 275 | 🌐 C | 📅 2026-11-23 - A graph database as an extension to PostgreSQL
+* [HugeGraph](https://github.com/apache/incubator-hugegraph) ⭐ 3,217 | 🐛 385 | 🌐 Java | 📅 2026-11-19 - A fast-speed and highly-scalable graph database
 
 ### Distributed Key-value Store
 
-* [etcd](https://github.com/etcd-io/etcd) ⭐ 52,670 | 🐛 566 | 🌐 Go | 📅 2026-11-28 - A distributed reliable key-value store written in Go
-* [Valkey](https://github.com/valkey-io/valkey) ⭐ 27,918 | 🐛 1,105 | 🌐 C | 📅 2026-11-29 - A distributed key-value datastore forked from Redis
-* [TiKV](https://github.com/tikv/tikv) ⭐ 16,973 | 🐛 2,016 | 🌐 Rust | 📅 2026-11-25 - A distributed transactional key-value database, originally created to complement TiDB
-* [FoundationDB](https://github.com/apple/foundationdb) ⭐ 16,879 | 🐛 894 | 🌐 C++ | 📅 2026-11-28 - A distributed, transactional key-value store from Apple
+* [etcd](https://github.com/etcd-io/etcd) ⭐ 52,677 | 🐛 575 | 🌐 Go | 📅 2026-11-29 - A distributed reliable key-value store written in Go
+* [Valkey](https://github.com/valkey-io/valkey) ⭐ 27,930 | 🐛 1,113 | 🌐 C | 📅 2026-11-29 - A distributed key-value datastore forked from Redis
+* [TiKV](https://github.com/tikv/tikv) ⭐ 16,974 | 🐛 2,016 | 🌐 Rust | 📅 2026-11-25 - A distributed transactional key-value database, originally created to complement TiDB
+* [FoundationDB](https://github.com/apple/foundationdb) ⭐ 16,881 | 🐛 897 | 🌐 C++ | 📅 2026-11-30 - A distributed, transactional key-value store from Apple
 * [Immudb](https://github.com/codenotary/immudb) ⭐ 9,053 | 🐛 118 | 🌐 Go | 📅 2026-11-28 - A database with built-in cryptographic proof and verification
-* [Apache Kvrocks](https://github.com/apache/kvrocks) ⭐ 4,510 | 🐛 272 | 🌐 C++ | 📅 2026-11-24 - A distributed key-value database that uses RocksDB as storage engine
+* [Apache Kvrocks](https://github.com/apache/kvrocks) ⭐ 4,512 | 🐛 273 | 🌐 C++ | 📅 2026-11-24 - A distributed key-value database that uses RocksDB as storage engine
 * [Riak](https://github.com/basho/riak) ⭐ 4,032 | 🐛 149 | 🌐 Shell | 📅 2026-08-14 | ⚠️ Inactive | - A decentralized key-value datastore from Basho Technologies
 
 ### Wide-column Key-value Store
 
-* [Scylla](https://github.com/scylladb/scylladb) ⭐ 15,854 | 🐛 2,809 | 🌐 C++ | 📅 2026-11-28 - LSM-Tree based wide-column API-compatible with Apache Cassandra and Amazon DynamoDB
-* [Apache Cassandra](https://github.com/apache/cassandra) ⭐ 10,167 | 🐛 581 | 🌐 Java | 📅 2026-11-27 - A highly-scalable LSM-Tree based partitioned row store
-* [Apache Hbase](https://github.com/apache/hbase) ⭐ 5,571 | 🐛 416 | 🌐 Java | 📅 2026-11-26 - A distributed wide column-oriented store modeled after Google' Bigtable
-* [Apache Accumulo](https://github.com/apache/accumulo) ⭐ 1,187 | 🐛 345 | 🌐 Java | 📅 2026-11-27 - A distributed key-value store with scalable data storage and retrieval, on top of Hadoop
+* [Scylla](https://github.com/scylladb/scylladb) ⭐ 15,857 | 🐛 2,814 | 🌐 C++ | 📅 2026-11-29 - LSM-Tree based wide-column API-compatible with Apache Cassandra and Amazon DynamoDB
+* [Apache Cassandra](https://github.com/apache/cassandra) ⭐ 10,172 | 🐛 583 | 🌐 Java | 📅 2026-11-27 - A highly-scalable LSM-Tree based partitioned row store
+* [Apache Hbase](https://github.com/apache/hbase) ⭐ 5,572 | 🐛 417 | 🌐 Java | 📅 2026-11-26 - A distributed wide column-oriented store modeled after Google' Bigtable
+* [Apache Accumulo](https://github.com/apache/accumulo) ⭐ 1,188 | 🐛 348 | 🌐 Java | 📅 2026-11-27 - A distributed key-value store with scalable data storage and retrieval, on top of Hadoop
 
 ### Embedded Key-value Store
 
 * [LevelDB](https://github.com/google/leveldb) ⭐ 39,583 | 🐛 442 | 🌐 C++ | 📅 2026-11-12 | ⚠️ Inactive | - A fast key-value storage library written at Google
-* [RocksDB](https://github.com/facebook/rocksdb) ⭐ 32,346 | 🐛 1,900 | 🌐 C++ | 📅 2026-11-28 - An embeddable, persistent key-value store developed by Meta (Facebook)
-* [BadgerDB](https://github.com/dgraph-io/badger) ⭐ 15,855 | 🐛 96 | 🌐 Go | 📅 2026-11-10 - An embeddable, fast key-value database written in pure Go
+* [RocksDB](https://github.com/facebook/rocksdb) ⭐ 32,357 | 🐛 1,902 | 🌐 C++ | 📅 2026-11-28 - An embeddable, persistent key-value store developed by Meta (Facebook)
+* [BadgerDB](https://github.com/dgraph-io/badger) ⭐ 15,866 | 🐛 96 | 🌐 Go | 📅 2026-11-10 - An embeddable, fast key-value database written in pure Go
 * [MyRocks](https://github.com/facebook/mysql-5.6) ⚠️ Archived - A RocksDB storage engine for MySQL
 
 ### Search Engine
 
-* [Elastic Search](https://github.com/elastic/elasticsearch) ⭐ 78,741 | 🐛 6,704 | 🌐 Java | 📅 2026-11-28 - A distributed, RESTful search engine optimized for speed
-* [Meilisearch](https://github.com/meilisearch/meilisearch) ⭐ 60,034 | 🐛 320 | 🌐 Rust | 📅 2026-11-26 - A fast search API with great integration support
-* [OpenSearch](https://github.com/opensearch-project/OpenSearch) ⭐ 14,085 | 🐛 3,387 | 🌐 Java | 📅 2026-11-28 - A community-driven, open source fork of Elasticsearch and Kibana
-* [Quickwit](https://github.com/quickwit-oss/quickwit) ⭐ 11,821 | 🐛 851 | 🌐 Rust | 📅 2026-11-27 - A fast cloud-native search engine for observability data
-* [ParadeDB](https://github.com/paradedb/paradedb) ⭐ 9,571 | 🐛 258 | 🌐 Rust | 📅 2026-11-28 - A search engine built on Postgres
-* [Sphinx](https://github.com/sphinxsearch/sphinx) ⭐ 1,825 | 🐛 20 | 🌐 C++ | 📅 2023-12-19 | ⚠️ Inactive | - A fulltext search engine with high speed of indexation
-* [Apache Solr](https://github.com/apache/solr) ⭐ 1,709 | 🐛 287 | 🌐 Java | 📅 2026-11-28 - A fast distributed search database built on Apache Lucene
+* [Elastic Search](https://github.com/elastic/elasticsearch) ⭐ 78,831 | 🐛 6,734 | 🌐 Java | 📅 2026-11-30 - A distributed, RESTful search engine optimized for speed
+* [Meilisearch](https://github.com/meilisearch/meilisearch) ⭐ 60,048 | 🐛 322 | 🌐 Rust | 📅 2026-11-26 - A fast search API with great integration support
+* [OpenSearch](https://github.com/opensearch-project/OpenSearch) ⭐ 14,090 | 🐛 3,384 | 🌐 Java | 📅 2026-11-30 - A community-driven, open source fork of Elasticsearch and Kibana
+* [Quickwit](https://github.com/quickwit-oss/quickwit) ⭐ 11,827 | 🐛 853 | 🌐 Rust | 📅 2026-11-27 - A fast cloud-native search engine for observability data
+* [ParadeDB](https://github.com/paradedb/paradedb) ⭐ 9,573 | 🐛 258 | 🌐 Rust | 📅 2026-11-29 - A search engine built on Postgres
+* [Sphinx](https://github.com/sphinxsearch/sphinx) ⭐ 1,824 | 🐛 20 | 🌐 C++ | 📅 2023-12-19 | ⚠️ Inactive | - A fulltext search engine with high speed of indexation
+* [Apache Solr](https://github.com/apache/solr) ⭐ 1,710 | 🐛 285 | 🌐 Java | 📅 2026-11-30 - A fast distributed search database built on Apache Lucene
 
 ### Streaming Database
 
-* [RisingWave](https://github.com/risingwavelabs/risingwave) ⭐ 9,433 | 🐛 1,880 | 🌐 Rust | 📅 2026-11-27 - A scalable Postgres for stream processing, analytics, and management
-* [Materialize](https://github.com/MaterializeInc/materialize) ⭐ 6,416 | 🐛 894 | 🌐 Rust | 📅 2026-11-29 - A real-time data warehouse purpose-built for operational workloads
+* [RisingWave](https://github.com/risingwavelabs/risingwave) ⭐ 9,434 | 🐛 1,881 | 🌐 Rust | 📅 2026-11-30 - A scalable Postgres for stream processing, analytics, and management
+* [Materialize](https://github.com/MaterializeInc/materialize) ⭐ 6,417 | 🐛 912 | 🌐 Rust | 📅 2026-11-30 - A real-time data warehouse purpose-built for operational workloads
 * [EventStoreDB](https://github.com/EventStore/EventStore) ⭐ 5,891 | 🐛 149 | 🌐 C# | 📅 2026-11-27 - An event-native database designed for event sourcing and event-driven architectures
-* [Timeplus Proton](https://github.com/timeplus-io/proton) ⭐ 2,288 | 🐛 52 | 🌐 C++ | 📅 2026-11-18 - A streaming SQL engine, fast and lightweight, powered by ClickHouse
-* [Fluss](https://github.com/alibaba/fluss) ⭐ 2,255 | 🐛 1,154 | 🌐 Java | 📅 2026-11-28 - A streaming storage serving as the real-time data layer for Lakehouse architectures
-* [KsqlDB](https://github.com/confluentinc/ksql) ⭐ 319 | 🐛 1,332 | 🌐 Java | 📅 2026-11-29 - A database for building stream processing applications on top of Apache Kafka
+* [Timeplus Proton](https://github.com/timeplus-io/proton) ⭐ 2,287 | 🐛 52 | 🌐 C++ | 📅 2026-11-18 - A streaming SQL engine, fast and lightweight, powered by ClickHouse
+* [Fluss](https://github.com/alibaba/fluss) ⭐ 2,255 | 🐛 1,156 | 🌐 Java | 📅 2026-11-28 - A streaming storage serving as the real-time data layer for Lakehouse architectures
+* [KsqlDB](https://github.com/confluentinc/ksql) ⭐ 320 | 🐛 1,332 | 🌐 Java | 📅 2026-11-29 - A database for building stream processing applications on top of Apache Kafka
 
 ### Time-Series Database
 
-* [Influxdb](https://github.com/influxdata/influxdb) ⭐ 31,837 | 🐛 2,183 | 🌐 Rust | 📅 2026-11-25 - A scalable datastore for metrics, events, and real-time analytics
-* [TDEngine](https://github.com/taosdata/TDengine) ⭐ 25,214 | 🐛 455 | 🌐 C | 📅 2026-11-27 - A high-performance, cloud native time-series database optimized for Internet of Things (IoT)
-* [TimeScaleDB](https://github.com/timescale/timescaledb) ⭐ 23,907 | 🐛 479 | 🌐 C | 📅 2026-11-28 - A fast ingest time-series SQL database packaged as a PostgreSQL extension
-* [QuestDB](https://github.com/questdb/questdb) ⭐ 17,556 | 🐛 1,638 | 🌐 Java | 📅 2026-11-29 - A time-series database for fast ingest and SQL queries
-* [GreptimeDB](https://github.com/GreptimeTeam/greptimedb) ⭐ 6,846 | 🐛 400 | 🌐 Rust | 📅 2026-11-28 - A cloud-native, unified time series database for metrics, logs and events
-* [Apache IoTDB](https://github.com/apache/iotdb) ⭐ 6,435 | 🐛 789 | 🌐 Java | 📅 2026-11-28 - An Internet of Things database with seamless integration with the Hadoop and Spark ecology
+* [Influxdb](https://github.com/influxdata/influxdb) ⭐ 31,840 | 🐛 2,182 | 🌐 Rust | 📅 2026-11-25 - A scalable datastore for metrics, events, and real-time analytics
+* [TDEngine](https://github.com/taosdata/TDengine) ⭐ 25,213 | 🐛 457 | 🌐 C | 📅 2026-11-27 - A high-performance, cloud native time-series database optimized for Internet of Things (IoT)
+* [TimeScaleDB](https://github.com/timescale/timescaledb) ⭐ 23,909 | 🐛 479 | 🌐 C | 📅 2026-11-29 - A fast ingest time-series SQL database packaged as a PostgreSQL extension
+* [QuestDB](https://github.com/questdb/questdb) ⭐ 17,559 | 🐛 1,643 | 🌐 Java | 📅 2026-11-30 - A time-series database for fast ingest and SQL queries
+* [GreptimeDB](https://github.com/GreptimeTeam/greptimedb) ⭐ 6,848 | 🐛 408 | 🌐 Rust | 📅 2026-11-29 - A cloud-native, unified time series database for metrics, logs and events
+* [Apache IoTDB](https://github.com/apache/iotdb) ⭐ 6,435 | 🐛 789 | 🌐 Java | 📅 2026-11-30 - An Internet of Things database with seamless integration with the Hadoop and Spark ecology
 * [Netflix Atlas](https://github.com/Netflix/atlas) ⭐ 3,589 | 🐛 13 | 🌐 Scala | 📅 2026-11-15 - An n-memory dimensional time series database developed and open sourced by Netflix
 * [HoraeDB](https://github.com/apache/horaedb) ⚠️ Archived - A distributed, cloud native time-series database
 * [KairosDB](https://github.com/kairosdb/kairosdb) ⭐ 1,756 | 🐛 141 | 🌐 Java | 📅 2026-03-05 | ⚠️ Inactive | - A scalable time series database written in Java
 
 ### Columnar OLAP Database
 
-* [Databend](https://github.com/datafuselabs/databend) ⭐ 9,508 | 🐛 503 | 🌐 Rust | 📅 2026-11-29 - An lastic, workload-aware cloud-native data warehouse built in Rust
+* [Databend](https://github.com/datafuselabs/databend) ⭐ 9,508 | 🐛 496 | 🌐 Rust | 📅 2026-11-30 - An lastic, workload-aware cloud-native data warehouse built in Rust
 * [Hydra](https://github.com/hydradatabase/hydra) ⭐ 3,039 | 🐛 34 | 🌐 C | 📅 2025-02-10 | ⚠️ Inactive | - A column-oriented Postgres extension
 * [Apache Kudu](https://github.com/apache/kudu) ⭐ 1,920 | 🐛 9 | 🌐 C++ | 📅 2026-11-23 -  A column-oriented data store for the Apache Hadoop ecosystem
-* [MonetDB](https://github.com/MonetDB/MonetDB) ⭐ 489 | 🐛 124 | 🌐 C | 📅 2026-11-27 - A high-performance columnar database originally developed by the CWI database research group
+* [MonetDB](https://github.com/MonetDB/MonetDB) ⭐ 489 | 🐛 135 | 🌐 C | 📅 2026-11-27 - A high-performance columnar database originally developed by the CWI database research group
 * [Greeenplum](https://github.com/greenplum-db/gpdb-archive) ⚠️ Archived | ⛔️ Archived | -  A column-oriented massively parallel PostgreSQL for analytics
 * [ByConity](https://github.com/ByConity/ByConity) - A cloud-native data warehouse forked from ClickHouse
 
 ### Real-time OLAP Engine
 
-* [ClickHouse](https://github.com/ClickHouse/ClickHouse) ⭐ 51,225 | 🐛 9,628 | 🌐 C++ | 📅 2026-11-29 - A real-time column-oriented database originally developed at Yandex
-* [Apache Doris](https://github.com/apache/doris) ⭐ 16,277 | 🐛 1,636 | 🌐 Java | 📅 2026-11-29 - A high-performance and real-time analytical database based on MPP architecture
-* [Apache Druid](https://github.com/apache/druid) ⭐ 14,099 | 🐛 756 | 🌐 Java | 📅 2026-11-26 - A high performance real-time OLAP engine developed and open sourced by Metamarkets
-* [StarRocks](https://github.com/StarRocks/StarRocks) ⭐ 12,296 | 🐛 1,787 | 🌐 Java | 📅 2026-11-28 -  A sub-second OLAP database supporting multi-dimensional analytics (Linux Foundation project)
-* [Apache Pinot](https://github.com/apache/pinot) ⭐ 6,175 | 🐛 1,255 | 🌐 Java | 📅 2026-11-27 - A a real-time distributed OLAP datastore open sourced by LinkedIn
+* [ClickHouse](https://github.com/ClickHouse/ClickHouse) ⭐ 51,243 | 🐛 9,617 | 🌐 C++ | 📅 2026-11-30 - A real-time column-oriented database originally developed at Yandex
+* [Apache Doris](https://github.com/apache/doris) ⭐ 16,279 | 🐛 1,641 | 🌐 Java | 📅 2026-11-30 - A high-performance and real-time analytical database based on MPP architecture
+* [Apache Druid](https://github.com/apache/druid) ⭐ 14,100 | 🐛 757 | 🌐 Java | 📅 2026-11-29 - A high performance real-time OLAP engine developed and open sourced by Metamarkets
+* [StarRocks](https://github.com/StarRocks/StarRocks) ⭐ 12,299 | 🐛 1,791 | 🌐 Java | 📅 2026-11-29 -  A sub-second OLAP database supporting multi-dimensional analytics (Linux Foundation project)
+* [Apache Pinot](https://github.com/apache/pinot) ⭐ 6,176 | 🐛 1,259 | 🌐 Java | 📅 2026-11-29 - A a real-time distributed OLAP datastore open sourced by LinkedIn
 * [Apache Kylin](https://github.com/apache/kylin) ⭐ 3,784 | 🐛 78 | 🌐 Java | 📅 2026-11-26 - A distributed OLAP engine designed to provide multi-dimensional analysis on Hadoop
 
 ### In-process OLAP Engine
 
-* [DuckDB](https://github.com/duckdb/duckdb) ⭐ 43,465 | 🐛 1,324 | 🌐 C++ | 📅 2026-11-29 - An in-process SQL OLAP Database Management System
-* [Apache DataFusion](https://github.com/apache/datafusion) ⭐ 9,685 | 🐛 2,472 | 🌐 Rust | 📅 2026-11-28 - An extensible query engine with SQL and Dataframe APIs
-* [SlateDB](https://github.com/slatedb/slatedb) ⭐ 3,692 | 🐛 229 | 🌐 Rust | 📅 2026-11-28 - A cloud-native embedded storage engine built on object storage
+* [DuckDB](https://github.com/duckdb/duckdb) ⭐ 43,500 | 🐛 1,340 | 🌐 C++ | 📅 2026-11-29 - An in-process SQL OLAP Database Management System
+* [Apache DataFusion](https://github.com/apache/datafusion) ⭐ 9,693 | 🐛 2,462 | 🌐 Rust | 📅 2026-11-30 - An extensible query engine with SQL and Dataframe APIs
+* [SlateDB](https://github.com/slatedb/slatedb) ⭐ 3,695 | 🐛 229 | 🌐 Rust | 📅 2026-11-28 - A cloud-native embedded storage engine built on object storage
 * [chdb](https://github.com/chdb-io/chdb) ⭐ 2,933 | 🐛 61 | 🌐 Python | 📅 2026-11-26 - An in-process OLAP SQL Engine powered by ClickHouse
 * [GlareDB](https://github.com/GlareDB/glaredb) ⭐ 1,019 | 🐛 130 | 🌐 Rust | 📅 2025-11-14 - A SQL database for running analytics across distributed data
 
 ### OLAP Extensions
 
-* [pg\_duckdb](https://github.com/duckdb/pg_duckdb) ⭐ 3,320 | 🐛 117 | 🌐 C++ | 📅 2026-11-23 - A Postgres extension that embeds DuckDB's analytics engine
-* [pg\_mooncake](https://github.com/Mooncake-Labs/pg_mooncake) ⭐ 2,013 | 🐛 17 | 🌐 Rust | 📅 2026-11-17 - A columnar storage extension for Postres based on DuckDB
+* [pg\_duckdb](https://github.com/duckdb/pg_duckdb) ⭐ 3,321 | 🐛 117 | 🌐 C++ | 📅 2026-11-23 - A Postgres extension that embeds DuckDB's analytics engine
+* [pg\_mooncake](https://github.com/Mooncake-Labs/pg_mooncake) ⭐ 2,012 | 🐛 16 | 🌐 Python | 📅 2026-11-29 - A columnar storage extension for Postres based on DuckDB
 * [pg\_parquet](https://github.com/CrunchyData/pg_parquet) ⭐ 697 | 🐛 5 | 🌐 Rust | 📅 2026-11-25 - A Postgres extension for reading and writing data lake Parquet files
 * [pg\_analytics](https://github.com/paradedb/pg_analytics) ⚠️ Archived - A DuckDB-powered analytics extension for Postgres
 
@@ -170,68 +170,68 @@ For more information about the above compiled landscape for 2025, please refer t
 
 ### Distributed File System
 
-* [Apache Hadoop HDFS](https://github.com/apache/hadoop) ⭐ 15,723 | 🐛 328 | 🌐 Java | 📅 2026-11-28 - A highly scalable distributed block-based file system
-* [JuiceFS](https://github.com/juicedata/juicefs) ⭐ 14,794 | 🐛 259 | 🌐 Go | 📅 2026-11-27 - A distributed POSIX file system built on top of Redis and S3
+* [Apache Hadoop HDFS](https://github.com/apache/hadoop) ⭐ 15,725 | 🐛 329 | 🌐 Java | 📅 2026-11-29 - A highly scalable distributed block-based file system
+* [JuiceFS](https://github.com/juicedata/juicefs) ⭐ 14,797 | 🐛 260 | 🌐 Go | 📅 2026-11-27 - A distributed POSIX file system built on top of Redis and S3
 * [GlusterFS](https://github.com/gluster/glusterfs) ⭐ 5,273 | 🐛 336 | 🌐 C | 📅 2026-11-25 | ⚠️ Inactive | - A scalable distributed storage that can scale to several petabytes
 * [Lustre](https://github.com/lustre) - A distributed parallel file system purpose-built to provide global POSIX-compliant namespace
 
 ### Distributed Object Store
 
 * [Minio](https://github.com/minio/minio) ⚠️ Archived - A high performance object storage being API compatible with Amazon S3
-* [Ceph](https://github.com/ceph/ceph) ⭐ 17,274 | 🐛 2,175 | 🌐 C++ | 📅 2026-11-29 - A distributed object, block, and file storage platform
-* [Apache Ozone](https://github.com/apache/ozone) ⭐ 1,339 | 🐛 138 | 🌐 Java | 📅 2026-11-28 - A scalable, redundant, and distributed object store for Apache Hadoop
+* [Ceph](https://github.com/ceph/ceph) ⭐ 17,277 | 🐛 2,191 | 🌐 C++ | 📅 2026-11-29 - A distributed object, block, and file storage platform
+* [Apache Ozone](https://github.com/apache/ozone) ⭐ 1,340 | 🐛 139 | 🌐 Java | 📅 2026-11-29 - A scalable, redundant, and distributed object store for Apache Hadoop
 * [Garage](https://git.deuxfleurs.fr/Deuxfleurs/garage) - A S3-compatible distributed object storage designed for self-hosting at a small-to-medium scale
 
 ### Serialisation Framework
 
-* [Arrow Feather](https://github.com/apache/arrow) ⭐ 17,371 | 🐛 2,165 | 🌐 C++ | 📅 2026-11-27 - A portable file format for storing Arrow tables or data frames
-* [Lance](https://github.com/lancedb/lance) ⭐ 7,399 | 🐛 1,176 | 🌐 Rust | 📅 2026-11-28 - A modern columnar data format for ML and LLMs implemented in Rust
-* [Vortex](https://github.com/spiraldb/vortex) ⭐ 3,364 | 🐛 540 | 🌐 Rust | 📅 2026-11-29 - A highly extensible and fast columnar file format
-* [Apache Avro](https://github.com/apache/avro) ⭐ 3,317 | 🐛 227 | 🌐 Java | 📅 2026-11-25 - An efficient and fast row-based binary serialisation framework
-* [Apache Parquet](https://github.com/apache/parquet-format) ⭐ 2,681 | 🐛 93 | 🌐 Thrift | 📅 2026-11-22 - An efficient columnar binary storage format that supports nested data
+* [Arrow Feather](https://github.com/apache/arrow) ⭐ 17,378 | 🐛 2,165 | 🌐 C++ | 📅 2026-11-29 - A portable file format for storing Arrow tables or data frames
+* [Lance](https://github.com/lancedb/lance) ⭐ 7,402 | 🐛 1,193 | 🌐 Rust | 📅 2026-11-29 - A modern columnar data format for ML and LLMs implemented in Rust
+* [Vortex](https://github.com/spiraldb/vortex) ⭐ 3,365 | 🐛 557 | 🌐 Rust | 📅 2026-11-30 - A highly extensible and fast columnar file format
+* [Apache Avro](https://github.com/apache/avro) ⭐ 3,317 | 🐛 232 | 🌐 Java | 📅 2026-11-29 - An efficient and fast row-based binary serialisation framework
+* [Apache Parquet](https://github.com/apache/parquet-format) ⭐ 2,683 | 🐛 95 | 🌐 Thrift | 📅 2026-11-29 - An efficient columnar binary storage format that supports nested data
 * [Apache ORC](https://github.com/apache/orc) ⭐ 774 | 🐛 29 | 🌐 Java | 📅 2026-11-09 - A self-describing type-aware columnar file format designed for Hadoop
 
 ### Open Table Format
 
-* [Apache Iceberg](https://github.com/apache/iceberg) ⭐ 9,460 | 🐛 953 | 🌐 Java | 📅 2026-11-28 -  A high-performance table format for large analytic tables developed at Netflix
-* [Delta Lake](https://github.com/delta-io/delta) ⭐ 9,086 | 🐛 1,084 | 🌐 Scala | 📅 2026-11-27 - A storage framework for building Lakehouse architecture developed by Databricks
-* [Apache Hudi](https://github.com/apache/hudi) ⭐ 6,397 | 🐛 3,304 | 🌐 Java | 📅 2026-11-28 - An open table format desined to support incremental data ingestion on cloud and Hadoop
-* [Apache Paimon](https://github.com/apache/incubator-paimon) ⭐ 3,461 | 🐛 890 | 🌐 Java | 📅 2026-11-28 - An Apache inclubating project to support streaming high-speed data ingestion
-* [OpenHouse](https://github.com/linkedin/openhouse) ⭐ 405 | 🐛 119 | 🌐 Java | 📅 2026-11-27 - A declarative catalog with data services for open Data Lakehouse formats
+* [Apache Iceberg](https://github.com/apache/iceberg) ⭐ 9,460 | 🐛 964 | 🌐 Java | 📅 2026-11-30 -  A high-performance table format for large analytic tables developed at Netflix
+* [Delta Lake](https://github.com/delta-io/delta) ⭐ 9,086 | 🐛 1,084 | 🌐 Scala | 📅 2026-11-29 - A storage framework for building Lakehouse architecture developed by Databricks
+* [Apache Hudi](https://github.com/apache/hudi) ⭐ 6,399 | 🐛 3,304 | 🌐 Java | 📅 2026-11-29 - An open table format desined to support incremental data ingestion on cloud and Hadoop
+* [Apache Paimon](https://github.com/apache/incubator-paimon) ⭐ 3,462 | 🐛 893 | 🌐 Java | 📅 2026-11-29 - An Apache inclubating project to support streaming high-speed data ingestion
+* [OpenHouse](https://github.com/linkedin/openhouse) ⭐ 406 | 🐛 119 | 🌐 Java | 📅 2026-11-27 - A declarative catalog with data services for open Data Lakehouse formats
 
 ### Native Open Table Format Library
 
-* [Delta-rs](https://github.com/delta-io/delta-rs) ⭐ 3,381 | 🐛 195 | 🌐 Rust | 📅 2026-11-28 - A native Rust library for Delta Lake, with bindings into Python
-* [PyIceberg](https://github.com/apache/iceberg-python) ⭐ 1,174 | 🐛 320 | 🌐 Python | 📅 2026-11-27 - A native Python library for interacting with Iceberg table format
-* [Hudi-rs](https://github.com/apache/hudi-rs) ⭐ 283 | 🐛 172 | 🌐 Rust | 📅 2026-11-27- A native Rust library for Apache Hudi, with bindings into Python
+* [Delta-rs](https://github.com/delta-io/delta-rs) ⭐ 3,381 | 🐛 186 | 🌐 Rust | 📅 2026-11-29 - A native Rust library for Delta Lake, with bindings into Python
+* [PyIceberg](https://github.com/apache/iceberg-python) ⭐ 1,174 | 🐛 331 | 🌐 Python | 📅 2026-11-29 - A native Python library for interacting with Iceberg table format
+* [Hudi-rs](https://github.com/apache/hudi-rs) ⭐ 283 | 🐛 174 | 🌐 Rust | 📅 2026-11-27- A native Rust library for Apache Hudi, with bindings into Python
 
 ### Universal Lakehouse
 
-* [Apache XTable](https://github.com/apache/incubator-xtable) ⭐ 1,364 | 🐛 197 | 🌐 Java | 📅 2026-11-28 - A unified framework supporting interoperability across multiple open-source table formats
+* [Apache XTable](https://github.com/apache/incubator-xtable) ⭐ 1,364 | 🐛 197 | 🌐 Java | 📅 2026-11-29 - A unified framework supporting interoperability across multiple open-source table formats
 * [Apache Amoro](https://github.com/apache/amoro) ⭐ 1,209 | 🐛 75 | 🌐 Java | 📅 2026-11-27 - A Lakehouse management system built on open data lake formats
 
 ## DATA INTEGRATION
 
 ### Data Integration Platform
 
-* [Airbyte](https://github.com/airbytehq/airbyte) ⭐ 22,459 | 🐛 2,824 | 🌐 Python | 📅 2026-11-26 - A data integration platform for ETL / ELT data pipelines with wide range of connectors
-* [Apache SeaTunnel](https://github.com/apache/seatunnel) ⭐ 9,839 | 🐛 1,153 | 🌐 Java | 📅 2026-11-28 - A high-performance, distributed data integration tool supporting vairous ingestion patterns
-* [Apache Camel](https://github.com/apache/camel) ⭐ 6,426 | 🐛 47 | 🌐 Java | 📅 2026-11-28 - An embeddable integration framework supporting many enterprise integration patterns
-* [Apache Nifi](https://github.com/apache/nifi) ⭐ 6,344 | 🐛 52 | 🌐 Java | 📅 2026-11-26 - A reliable, scalable low-code data integration platform with good enterprise support
-* [dlt](https://github.com/dlt-hub/dlt) ⭐ 6,151 | 🐛 509 | 🌐 Python | 📅 2026-11-28 - A lightweight data integration library for Python-first data platforms
-* [Meltano](https://github.com/meltano/meltano) ⭐ 2,687 | 🐛 173 | 🌐 Python | 📅 2026-11-28 - A declarative code-first data integration engine
+* [Airbyte](https://github.com/airbytehq/airbyte) ⭐ 22,460 | 🐛 2,825 | 🌐 Python | 📅 2026-11-26 - A data integration platform for ETL / ELT data pipelines with wide range of connectors
+* [Apache SeaTunnel](https://github.com/apache/seatunnel) ⭐ 9,842 | 🐛 1,186 | 🌐 Java | 📅 2026-11-29 - A high-performance, distributed data integration tool supporting vairous ingestion patterns
+* [Apache Camel](https://github.com/apache/camel) ⭐ 6,426 | 🐛 56 | 🌐 Java | 📅 2026-11-29 - An embeddable integration framework supporting many enterprise integration patterns
+* [Apache Nifi](https://github.com/apache/nifi) ⭐ 6,346 | 🐛 52 | 🌐 Java | 📅 2026-11-26 - A reliable, scalable low-code data integration platform with good enterprise support
+* [dlt](https://github.com/dlt-hub/dlt) ⭐ 6,155 | 🐛 511 | 🌐 Python | 📅 2026-11-30 - A lightweight data integration library for Python-first data platforms
+* [Meltano](https://github.com/meltano/meltano) ⭐ 2,688 | 🐛 173 | 🌐 Python | 📅 2026-11-29 - A declarative code-first data integration engine
 * [Apache Gobblin](https://github.com/apache/gobblin) ⭐ 2,270 | 🐛 142 | 🌐 Java | 📅 2026-10-15 - A distributed data integration framework built by LinkedIn supporting both streaming and batch data
 * [Apache Inlong](https://github.com/apache/Inlong) ⭐ 1,502 | 🐛 25 | 🌐 Java | 📅 2026-11-22 - An integration framework for supporting massive data, originally built at Tencent
-* [Estuary Flow](https://github.com/estuary/flow) ⭐ 998 | 🐛 205 | 🌐 Rust | 📅 2026-11-26 - A real-time ETL and data pipeline platform for quick data integration
+* [Estuary Flow](https://github.com/estuary/flow) ⭐ 998 | 🐛 204 | 🌐 Rust | 📅 2026-11-26 - A real-time ETL and data pipeline platform for quick data integration
 
 ### CDC Tool
 
-* [Kafka Connect](https://github.com/apache/kafka) ⭐ 34,313 | 🐛 736 | 🌐 Java | 📅 2026-11-28 - A streaming data integration framework and runtime on top of Apache Kafka supporting CDC
-* [Debezium](https://github.com/debezium/debezium) ⭐ 13,385 | 🐛 150 | 🌐 Java | 📅 2026-11-27 - A change data capture framework supporting variety of databases
-* [Redpanda Conenct](https://github.com/redpanda-data/connect) ⭐ 8,814 | 🐛 393 | 🌐 Go | 📅 2026-11-28 - A data streaming and integration framework on top of Redpanda
-* [Flink CDC](https://github.com/apache/flink-cdc) ⭐ 6,493 | 🐛 101 | 🌐 Java | 📅 2026-11-25 - CDC Connectors for Apache Flink engine supporting different databases
-* [RudderStack](https://github.com/rudderlabs/rudder-server) ⭐ 4,520 | 🐛 47 | 🌐 Go | 📅 2026-11-27 - A headless Customer Data Platform to build data pipelines, open alternative to Segment
-* [PeerDB](https://github.com/PeerDB-io/peerdb) ⭐ 3,328 | 🐛 227 | 🌐 Go | 📅 2026-11-29 - A CDC tool to replicate data from Postgres to data warehouses, queues and other storage
+* [Kafka Connect](https://github.com/apache/kafka) ⭐ 34,393 | 🐛 729 | 🌐 Java | 📅 2026-11-30 - A streaming data integration framework and runtime on top of Apache Kafka supporting CDC
+* [Debezium](https://github.com/debezium/debezium) ⭐ 13,391 | 🐛 151 | 🌐 Java | 📅 2026-11-27 - A change data capture framework supporting variety of databases
+* [Redpanda Conenct](https://github.com/redpanda-data/connect) ⭐ 8,816 | 🐛 394 | 🌐 Go | 📅 2026-11-29 - A data streaming and integration framework on top of Redpanda
+* [Flink CDC](https://github.com/apache/flink-cdc) ⭐ 6,493 | 🐛 100 | 🌐 Java | 📅 2026-11-25 - CDC Connectors for Apache Flink engine supporting different databases
+* [RudderStack](https://github.com/rudderlabs/rudder-server) ⭐ 4,520 | 🐛 45 | 🌐 Go | 📅 2026-11-29 - A headless Customer Data Platform to build data pipelines, open alternative to Segment
+* [PeerDB](https://github.com/PeerDB-io/peerdb) ⭐ 3,328 | 🐛 246 | 🌐 Go | 📅 2026-11-29 - A CDC tool to replicate data from Postgres to data warehouses, queues and other storage
 * [Dozer](https://github.com/getdozer/dozer) ⭐ 1,574 | 🐛 198 | 🌐 Rust | 📅 2024-06-18 - A real-time CDC based data integration tool between various sources and sinks
 * [Brooklin](https://github.com/linkedin/brooklin) ⭐ 974 | 🐛 40 | 🌐 Java | 📅 2026-08-19 | ⚠️ Inactive | - A distributed platform for streaming data between various heterogeneous source and destination systems
 * [Artie Transfer](https://github.com/artie-labs/transfer) - A real-time CDC replication solution between OLTP and OLAP databases
@@ -239,26 +239,26 @@ For more information about the above compiled landscape for 2025, please refer t
 ### Data Migration
 
 * [DBmate](https://github.com/amacneil/dbmate) ⭐ 7,575 | 🐛 30 | 🌐 Go | 📅 2026-11-27 - A lightweight, framework-agnostic database migration tool.
-* [Ingestr](https://github.com/bruin-data/ingestr) ⭐ 4,055 | 🐛 30 | 🌐 Go | 📅 2026-11-29 - A CLI tool to copy data between any databases with a single command
-* [Sling](https://github.com/slingdata-io/sling-cli) ⭐ 929 | 🐛 31 | 🌐 Go | 📅 2026-11-25 - A CLI tool to transfer data from a source to target storage/database
+* [Ingestr](https://github.com/bruin-data/ingestr) ⭐ 4,055 | 🐛 31 | 🌐 Go | 📅 2026-11-29 - A CLI tool to copy data between any databases with a single command
+* [Sling](https://github.com/slingdata-io/sling-cli) ⭐ 929 | 🐛 31 | 🌐 Go | 📅 2026-11-29 - A CLI tool to transfer data from a source to target storage/database
 
 ### Log & Event Collection
 
-* [Steampipe](https://github.com/turbot/steampipe) ⭐ 8,024 | 🐛 4 | 🌐 Go | 📅 2026-11-28 - A zero-ETL solution for getting data directly from APIs and services
+* [Steampipe](https://github.com/turbot/steampipe) ⭐ 8,023 | 🐛 4 | 🌐 Go | 📅 2026-11-28 - A zero-ETL solution for getting data directly from APIs and services
 * [Snowplow](https://github.com/snowplow/snowplow) ⭐ 7,051 | 🐛 59 | 🌐 Scala | 📅 2026-11-26 | ⚠️ Inactive | - A cloud-native engine for collecting behavioral data and load into various cloud storage systems
 * [CloudQuery](https://github.com/cloudquery/cloudquery) ⭐ 6,564 | 🐛 174 | 🌐 Go | 📅 2026-11-28 - An ETL tool for syncing data from cloud APIs to variety of supported destinations
-* [Jitsu](https://github.com/jitsucom/jitsu) ⭐ 5,143 | 🐛 79 | 🌐 TypeScript | 📅 2026-11-27 - A fully-scriptable data ingestion engine for collecting event data
+* [Jitsu](https://github.com/jitsucom/jitsu) ⭐ 5,146 | 🐛 79 | 🌐 TypeScript | 📅 2026-11-27 - A fully-scriptable data ingestion engine for collecting event data
 * [Apache Flume](https://github.com/apache/flume) ⭐ 2,569 | 🐛 78 | 🌐 Java | 📅 2026-11-20 | ⚠️ Inactive | - A scalable distributed log aggregation service
 * [EventMesh](https://github.com/apache/eventmesh) ⭐ 1,760 | 🐛 245 | 🌐 Java | 📅 2026-11-28 - A serverless event middlewar for collecting and loading event data into various targets
 
 ### Event Hub
 
-* [Apache Kafka](https://github.com/apache/kafka) ⭐ 34,313 | 🐛 736 | 🌐 Java | 📅 2026-11-28 - A highly scalable distributed event store and streaming platform
-* [NSQ](https://github.com/nsqio/nsq) ⭐ 25,782 | 🐛 83 | 🌐 Go | 📅 2026-08-11 - A realtime distributed messaging platform designed to operate at scale
-* [Apache RocketMQ](https://github.com/apache/rocketmq) ⭐ 22,668 | 🐛 722 | 🌐 Java | 📅 2026-11-27 - A a cloud native messaging and streaming platform
-* [Apache Pulsar](https://github.com/apache/pulsar) ⭐ 15,370 | 🐛 512 | 🌐 Java | 📅 2026-11-28 - A scalable distributed pub-sub messaging system
+* [Apache Kafka](https://github.com/apache/kafka) ⭐ 34,393 | 🐛 729 | 🌐 Java | 📅 2026-11-30 - A highly scalable distributed event store and streaming platform
+* [NSQ](https://github.com/nsqio/nsq) ⭐ 25,783 | 🐛 82 | 🌐 Go | 📅 2026-08-11 - A realtime distributed messaging platform designed to operate at scale
+* [Apache RocketMQ](https://github.com/apache/rocketmq) ⭐ 22,670 | 🐛 724 | 🌐 Java | 📅 2026-11-27 - A a cloud native messaging and streaming platform
+* [Apache Pulsar](https://github.com/apache/pulsar) ⭐ 15,371 | 🐛 514 | 🌐 Java | 📅 2026-11-29 - A scalable distributed pub-sub messaging system
 * [Redpanda](https://github.com/redpanda-data/redpanda) ⚠️ Archived - A high performance Kafka API compatible streaming data platform
-* [AutoMQ](https://github.com/AutoMQ/automq) ⭐ 10,938 | 🐛 69 | 🌐 Java | 📅 2026-11-27 - A a cloud-first alternative to Kafka using S3 as the main storage layer
+* [AutoMQ](https://github.com/AutoMQ/automq) ⭐ 10,939 | 🐛 69 | 🌐 Java | 📅 2026-11-27 - A a cloud-first alternative to Kafka using S3 as the main storage layer
 * [Memphis](https://github.com/memphisdev/memphis) ⭐ 3,443 | 🐛 111 | 🌐 Go | 📅 2026-03-02 | ⚠️ Inactive | - A scalable data streaming platform for building event-driven applications
 
 ### Reverse ETL
@@ -269,110 +269,110 @@ For more information about the above compiled landscape for 2025, please refer t
 
 ### Unified Processing
 
-* [Apache Spark](https://github.com/apache/spark) ⭐ 44,669 | 🐛 896 | 🌐 Scala | 📅 2026-11-29 - A unified analytics engine for large-scale data processing
-* [Apache Beam](https://github.com/apache/beam) ⭐ 8,730 | 🐛 3,739 | 🌐 Java | 📅 2026-11-28 - A unified programming model supporting execution on popular distributed processing backends
-* [Dinky](https://github.com/DataLinkDC/dinky) ⭐ 3,778 | 🐛 19 | 🌐 Java | 📅 2026-11-27 - A unified streaming & batch computation platform based on Apache Flink
-* [Feldora](https://github.com/feldera/feldera) ⭐ 2,186 | 🐛 544 | 🌐 Rust | 📅 2026-11-29 - A unified incremental computation engine
+* [Apache Spark](https://github.com/apache/spark) ⭐ 44,678 | 🐛 895 | 🌐 Scala | 📅 2026-11-30 - A unified analytics engine for large-scale data processing
+* [Apache Beam](https://github.com/apache/beam) ⭐ 8,730 | 🐛 3,746 | 🌐 Java | 📅 2026-11-29 - A unified programming model supporting execution on popular distributed processing backends
+* [Dinky](https://github.com/DataLinkDC/dinky) ⭐ 3,779 | 🐛 19 | 🌐 Java | 📅 2026-11-27 - A unified streaming & batch computation platform based on Apache Flink
+* [Feldora](https://github.com/feldera/feldera) ⭐ 2,187 | 🐛 549 | 🌐 Rust | 📅 2026-11-30 - A unified incremental computation engine
 
 ### Batch processing
 
-* [Hadoop MapReduce](https://github.com/apache/hadoop) ⭐ 15,723 | 🐛 328 | 🌐 Java | 📅 2026-11-28 - A  highly scalable distributed batch processing framework from Apache Hadoop project
+* [Hadoop MapReduce](https://github.com/apache/hadoop) ⭐ 15,725 | 🐛 329 | 🌐 Java | 📅 2026-11-29 - A  highly scalable distributed batch processing framework from Apache Hadoop project
 * [Apache Tez](https://github.com/apache/tez) ⭐ 523 | 🐛 76 | 🌐 Java | 📅 2026-11-22 - A distributed data processing pipeline built for Apache Hive and Hadoop
 
 ### Stream Processing
 
-* [Apache Flink](https://github.com/apache/flink) ⭐ 26,504 | 🐛 469 | 🌐 Java | 📅 2026-11-28 - A scalable high throughput stream processing framework
+* [Apache Flink](https://github.com/apache/flink) ⭐ 26,505 | 🐛 471 | 🌐 Java | 📅 2026-11-29 - A scalable high throughput stream processing framework
 * [Akka](https://github.com/akka/akka) ⭐ 13,296 | 🐛 902 | 🌐 Scala | 📅 2026-11-27 - A highly concurrent, distributed, message-driven processing system based on Actor Model
 * [Apache Storm](https://github.com/apache/storm) ⭐ 6,705 | 🐛 37 | 🌐 Java | 📅 2026-11-25 - A distributed realtime computation system based on  Actor Model framework
-* [FastStream](https://github.com/airtai/faststream) ⭐ 5,396 | 🐛 92 | 🌐 Python | 📅 2026-11-28 - A Python framework for interacting with event streams such as Apache Kafka
+* [FastStream](https://github.com/airtai/faststream) ⭐ 5,398 | 🐛 92 | 🌐 Python | 📅 2026-11-28 - A Python framework for interacting with event streams such as Apache Kafka
 * [Fluvio](https://github.com/infinyon/fluvio) ⭐ 5,272 | 🐛 141 | 🌐 Rust | 📅 2026-11-05 - A lean distributed stream processing system written in Rust and web assembly
-* [Arroyo](https://github.com/ArroyoSystems/arroyo) ⭐ 5,087 | 🐛 140 | 🌐 Rust | 📅 2026-11-25 - A distributed stream processing engine written in Rust
-* [Timeplus Proton](https://github.com/timeplus-io/proton) ⭐ 2,288 | 🐛 52 | 🌐 C++ | 📅 2026-11-18 - A streaming SQL engine, fast and lightweight, powered by ClickHouse
+* [Arroyo](https://github.com/ArroyoSystems/arroyo) ⭐ 5,088 | 🐛 140 | 🌐 Rust | 📅 2026-11-25 - A distributed stream processing engine written in Rust
+* [Timeplus Proton](https://github.com/timeplus-io/proton) ⭐ 2,287 | 🐛 52 | 🌐 C++ | 📅 2026-11-18 - A streaming SQL engine, fast and lightweight, powered by ClickHouse
 * [Bento](https://github.com/warpstreamlabs/bento) ⭐ 2,214 | 🐛 160 | 🌐 Go | 📅 2026-11-26 - A stream processing engine from WarpStream Labs (forked from Benthos)
-* [Bytewax](https://github.com/bytewax/bytewax) ⭐ 2,076 | 🐛 74 | 🌐 Python | 📅 2026-11-13 - A Python stream processing framework with a Rust distributed processing engine
+* [Bytewax](https://github.com/bytewax/bytewax) ⭐ 2,075 | 🐛 74 | 🌐 Python | 📅 2026-11-13 - A Python stream processing framework with a Rust distributed processing engine
 * [Apache Samza](https://github.com/apache/samza) ⭐ 846 | 🐛 43 | 🌐 Java | 📅 2026-09-01 - A distributed stream processing framework which uses Kafka and Hadoop, originally developed by LinkedIn
 
 ### Python Processing Framework
 
-* [PySpark](https://github.com/apache/spark) ⭐ 44,669 | 🐛 896 | 🌐 Scala | 📅 2026-11-29 - An interface for Apache Spark in Python
-* [Polars](https://github.com/pola-rs/polars) ⭐ 40,567 | 🐛 2,878 | 🌐 Rust | 📅 2026-11-28 - A multithreaded Dataframe with vectorized query engine, written in Rust
-* [Apache Arrow](https://github.com/apache/arrow) ⭐ 17,371 | 🐛 2,165 | 🌐 C++ | 📅 2026-11-27 - An efficient in-memory data format
-* [cuDF](https://github.com/rapidsai/cudf) ⭐ 9,812 | 🐛 1,464 | 🌐 C++ | 📅 2026-11-28 -  A GPU-accelerated pandas API dataFrame library
+* [PySpark](https://github.com/apache/spark) ⭐ 44,678 | 🐛 895 | 🌐 Scala | 📅 2026-11-30 - An interface for Apache Spark in Python
+* [Polars](https://github.com/pola-rs/polars) ⭐ 40,586 | 🐛 2,884 | 🌐 Rust | 📅 2026-11-29 - A multithreaded Dataframe with vectorized query engine, written in Rust
+* [Apache Arrow](https://github.com/apache/arrow) ⭐ 17,378 | 🐛 2,165 | 🌐 C++ | 📅 2026-11-29 - An efficient in-memory data format
+* [cuDF](https://github.com/rapidsai/cudf) ⭐ 9,814 | 🐛 1,465 | 🌐 C++ | 📅 2026-11-28 -  A GPU-accelerated pandas API dataFrame library
 * [Vaex](https://github.com/vaexio/vaex) ⭐ 8,519 | 🐛 552 | 🌐 Python | 📅 2026-11-06 - A high performance Python library for  big tabular datasets.
-* [Ibis](https://github.com/ibis-project/ibis) ⭐ 6,710 | 🐛 580 | 🌐 Python | 📅 2026-11-28 - A portable Python dataframe library supporting many engine backends
-* [Daft](https://github.com/Eventual-Inc/Daft) ⭐ 5,870 | 🐛 491 | 🌐 Rust | 📅 2026-11-09 - A distributed query engine for large-scale data processing using Python or SQL
+* [Ibis](https://github.com/ibis-project/ibis) ⭐ 6,711 | 🐛 582 | 🌐 Python | 📅 2026-11-28 - A portable Python dataframe library supporting many engine backends
+* [Daft](https://github.com/Eventual-Inc/Daft) ⭐ 5,872 | 🐛 491 | 🌐 Rust | 📅 2026-11-09 - A distributed query engine for large-scale data processing using Python or SQL
 * [SQLFrame](https://github.com/eakmanrq/sqlframe) ⭐ 545 | 🐛 5 | 🌐 Python | 📅 2026-11-28 - A Spark DataFrame API compatible library for data transformation
 
 ### Python Workflow Scaling
 
-* [RAY](https://github.com/ray-project/ray) ⭐ 44,400 | 🐛 3,896 | 🌐 Python | 📅 2026-11-28 - A unified framework with distributed runtime for scaling Python applications
-* [Dask](https://github.com/dask/dask) ⭐ 13,960 | 🐛 1,458 | 🌐 Python | 📅 2026-11-26 - A flexible parallel computing library with task scheduling
-* [Modin](https://github.com/modin-project/modin) ⭐ 10,392 | 🐛 728 | 🌐 Python | 📅 2026-02-10 - A library for scaling Pandas workflows to multi-threded execution
+* [RAY](https://github.com/ray-project/ray) ⭐ 44,408 | 🐛 3,920 | 🌐 Python | 📅 2026-11-29 - A unified framework with distributed runtime for scaling Python applications
+* [Dask](https://github.com/dask/dask) ⭐ 13,962 | 🐛 1,460 | 🌐 Python | 📅 2026-11-26 - A flexible parallel computing library with task scheduling
+* [Modin](https://github.com/modin-project/modin) ⭐ 10,392 | 🐛 726 | 🌐 Python | 📅 2026-02-10 - A library for scaling Pandas workflows to multi-threded execution
 * [Pandaral·lel](https://github.com/nalepae/pandarallel) ⭐ 3,794 | 🐛 100 | 🌐 Python | 📅 2024-07-09 | ⚠️ Inactive | - A library to parallelize Pandas operations on all available CPUs
 
 ### SQL Toolkit
 
-* [SQLAlchemy](https://github.com/sqlalchemy/sqlalchemy) ⭐ 12,314 | 🐛 222 | 🌐 Python | 📅 2026-11-24 - A Python SQL toolkit and Object Relational Mapper
-* [SQLGlot](https://github.com/tobymao/sqlglot) ⭐ 9,825 | 🐛 6 | 🌐 Python | 📅 2026-11-28 - A Python SQL parser and transpiler
+* [SQLAlchemy](https://github.com/sqlalchemy/sqlalchemy) ⭐ 12,315 | 🐛 222 | 🌐 Python | 📅 2026-11-29 - A Python SQL toolkit and Object Relational Mapper
+* [SQLGlot](https://github.com/tobymao/sqlglot) ⭐ 9,827 | 🐛 10 | 🌐 Python | 📅 2026-11-29 - A Python SQL parser and transpiler
 
 ## WORKFLOW MANAGEMENT & DATAOPS
 
 ### Workflow Orchestration
 
-* [Apache Airflow](https://github.com/apache/airflow) ⭐ 47,730 | 🐛 1,954 | 🌐 Python | 📅 2026-11-28 - A plaform for creating and scheduling workflows as directed acyclic graphs (DAGs) of tasks
-* [Kestra](https://github.com/kestra-io/kestra) ⭐ 30,388 | 🐛 609 | 🌐 Java | 📅 2026-11-28 - A declarative language-agnostic worfklow orchestration and scheduling platform
-* [Temporal](https://github.com/temporalio/temporal) ⭐ 24,725 | 🐛 1,082 | 🌐 Go | 📅 2026-11-28 - A resilient workflow management system, originated as a fork of Uber's Cadence
-* [Prefect](https://github.com/PrefectHQ/prefect) ⭐ 24,255 | 🐛 810 | 🌐 Python | 📅 2026-11-28 - A Python based workflow orchestration tool
-* [Luigi](https://github.com/spotify/luigi) ⭐ 18,797 | 🐛 198 | 🌐 Python | 📅 2026-11-26 - A python library for building complex pipelines of batch jobs
-* [Windmill](https://github.com/windmill-labs/windmill) ⭐ 18,757 | 🐛 863 | 🌐 Rust | 📅 2026-11-28 - A fast workflow engine, and open-source alternative to Airplane and Retool
-* [Argo](https://github.com/argoproj/argo-workflows) ⭐ 17,125 | 🐛 1,407 | 🌐 Go | 📅 2026-11-28 - A container-native workflow engine for orchestrating parallel jobs on Kubernetes
-* [Dagster](https://github.com/dagster-io/dagster) ⭐ 16,488 | 🐛 2,634 | 🌐 Python | 📅 2026-11-25 - A cloud-native data pipeline orchestrator written in Python
-* [Apache DolpinScheduler](https://github.com/apache/dolphinscheduler) ⭐ 14,570 | 🐛 133 | 🌐 Java | 📅 2026-11-28 - A low-code high performance workflow orchestration platform
-* [Cadence](https://github.com/uber/cadence) ⭐ 9,576 | 🐛 215 | 🌐 Go | 📅 2026-11-26 - A distributed, scalable available orchestration supporting different language client libraries
+* [Apache Airflow](https://github.com/apache/airflow) ⭐ 47,748 | 🐛 1,961 | 🌐 Python | 📅 2026-11-30 - A plaform for creating and scheduling workflows as directed acyclic graphs (DAGs) of tasks
+* [Kestra](https://github.com/kestra-io/kestra) ⭐ 30,395 | 🐛 611 | 🌐 Java | 📅 2026-11-29 - A declarative language-agnostic worfklow orchestration and scheduling platform
+* [Temporal](https://github.com/temporalio/temporal) ⭐ 24,757 | 🐛 1,092 | 🌐 Go | 📅 2026-11-30 - A resilient workflow management system, originated as a fork of Uber's Cadence
+* [Prefect](https://github.com/PrefectHQ/prefect) ⭐ 24,259 | 🐛 810 | 🌐 Python | 📅 2026-11-28 - A Python based workflow orchestration tool
+* [Luigi](https://github.com/spotify/luigi) ⭐ 18,797 | 🐛 196 | 🌐 Python | 📅 2026-11-29 - A python library for building complex pipelines of batch jobs
+* [Windmill](https://github.com/windmill-labs/windmill) ⭐ 18,771 | 🐛 865 | 🌐 Rust | 📅 2026-11-30 - A fast workflow engine, and open-source alternative to Airplane and Retool
+* [Argo](https://github.com/argoproj/argo-workflows) ⭐ 17,128 | 🐛 1,417 | 🌐 Go | 📅 2026-11-29 - A container-native workflow engine for orchestrating parallel jobs on Kubernetes
+* [Dagster](https://github.com/dagster-io/dagster) ⭐ 16,491 | 🐛 2,636 | 🌐 Python | 📅 2026-11-25 - A cloud-native data pipeline orchestrator written in Python
+* [Apache DolpinScheduler](https://github.com/apache/dolphinscheduler) ⭐ 14,571 | 🐛 140 | 🌐 Java | 📅 2026-11-28 - A low-code high performance workflow orchestration platform
+* [Cadence](https://github.com/uber/cadence) ⭐ 9,577 | 🐛 216 | 🌐 Go | 📅 2026-11-26 - A distributed, scalable available orchestration supporting different language client libraries
 * [Mage.ai](https://github.com/mage-ai/mage-ai) ⭐ 8,850 | 🐛 637 | 🌐 Python | 📅 2026-11-20 - A platform for integrating, cheduling and managing data pipelines
-* [Flyte](https://github.com/flyteorg/flyte) ⭐ 7,801 | 🐛 240 | 🌐 Go | 📅 2026-11-28 - A scalable and flexible workflow orchestration platform for both data and ML workloads
+* [Flyte](https://github.com/flyteorg/flyte) ⭐ 7,802 | 🐛 234 | 🌐 Go | 📅 2026-11-29 - A scalable and flexible workflow orchestration platform for both data and ML workloads
 * [Azkaban](https://github.com/azkaban/azkaban) ⭐ 4,508 | 🐛 800 | 🌐 Java | 📅 2024-07-03 | ⚠️ Inactive | - A batch workflow job scheduler created at LinkedIn to run Hadoop jobs
 * [Maestro](https://github.com/Netflix/maestro) ⭐ 3,859 | 🐛 37 | 🌐 Java | 📅 2026-11-06 - A general-purpose workflow orchestrator developed by Netflix
 
 ### Job Scheduling
 
-* [Celery](https://github.com/celery/celery) ⭐ 29,284 | 🐛 782 | 🌐 Python | 📅 2026-11-28 - A distributed Task Queue system for Python
-* [ApScheduler](https://github.com/agronholm/apscheduler/) ⭐ 7,724 | 🐛 121 | 🌐 Python | 📅 2026-11-21 - An advanced task scheduler and task queue system for Python
+* [Celery](https://github.com/celery/celery) ⭐ 29,290 | 🐛 782 | 🌐 Python | 📅 2026-11-29 - A distributed Task Queue system for Python
+* [ApScheduler](https://github.com/agronholm/apscheduler/) ⭐ 7,726 | 🐛 121 | 🌐 Python | 📅 2026-11-21 - An advanced task scheduler and task queue system for Python
 * [DKron](https://github.com/distribworks/dkron) ⭐ 4,742 | 🐛 51 | 🌐 Go | 📅 2026-11-23 - A distributed, fault tolerant job scheduling system
 
 ### Data Quality
 
-* [Pydantic](https://github.com/pydantic/pydantic) ⭐ 29,724 | 🐛 662 | 🌐 Python | 📅 2026-11-25 - A data validation library using Python type hints
-* [Great Expectations](https://github.com/great-expectations/great_expectations) ⭐ 11,956 | 🐛 59 | 🌐 Python | 📅 2026-11-17 - A data validation and profiling tool written in Python
-* [Pandera](https://github.com/unionai-oss/pandera) ⭐ 4,540 | 🐛 509 | 🌐 Python | 📅 2026-11-24 - A light-weight, flexible, and expressive statistical data testing library
-* [Deeque](https://github.com/awslabs/deequ) ⭐ 3,663 | 🐛 66 | 🌐 Scala | 📅 2026-10-20 - A library based on Apache Spark for measuring data quality in large datasets
+* [Pydantic](https://github.com/pydantic/pydantic) ⭐ 29,742 | 🐛 657 | 🌐 Python | 📅 2026-11-29 - A data validation library using Python type hints
+* [Great Expectations](https://github.com/great-expectations/great_expectations) ⭐ 11,958 | 🐛 59 | 🌐 Python | 📅 2026-11-17 - A data validation and profiling tool written in Python
+* [Pandera](https://github.com/unionai-oss/pandera) ⭐ 4,542 | 🐛 509 | 🌐 Python | 📅 2026-11-24 - A light-weight, flexible, and expressive statistical data testing library
+* [Deeque](https://github.com/awslabs/deequ) ⭐ 3,664 | 🐛 66 | 🌐 Scala | 📅 2026-10-20 - A library based on Apache Spark for measuring data quality in large datasets
 * [Data-diff](https://github.com/datafold/data-diff) ⚠️ Archived | ⛔️ Archived | - A tool for comparing tables within or across databases
 * [Soda](https://github.com/sodadata/soda-core) ⭐ 2,466 | 🐛 217 | 🌐 Python | 📅 2026-11-28 - A CLI tool and Python library for data quality testing
 
 ### Data Versioning
 
-* [Dolt](https://github.com/dolthub/dolt) ⭐ 25,013 | 🐛 690 | 🌐 Go | 📅 2026-11-25 - A Git for data tool
-* [DVC](https://github.com/iterative/dvc) ⭐ 16,003 | 🐛 233 | 🌐 Python | 📅 2026-11-24 - A data version control tool for data and ML experiments
-* [Git-lfs](https://github.com/git-lfs/git-lfs) ⭐ 14,632 | 🐛 521 | 🌐 Go | 📅 2026-11-27 - A Git extension for versioning large files
+* [Dolt](https://github.com/dolthub/dolt) ⭐ 25,018 | 🐛 700 | 🌐 Go | 📅 2026-11-25 - A Git for data tool
+* [DVC](https://github.com/iterative/dvc) ⭐ 16,007 | 🐛 236 | 🌐 Python | 📅 2026-11-24 - A data version control tool for data and ML experiments
+* [Git-lfs](https://github.com/git-lfs/git-lfs) ⭐ 14,631 | 🐛 521 | 🌐 Go | 📅 2026-11-27 - A Git extension for versioning large files
 * [LakeFS](https://github.com/treeverse/lakeFS) ⭐ 5,594 | 🐛 454 | 🌐 Go | 📅 2026-11-26 - A data version control for data stored in data lakes
-* [Datachain](https://github.com/iterative/datachain) ⭐ 2,832 | 🐛 136 | 🌐 Python | 📅 2026-11-29 - A Python-based framework for versioning for unstructured Data
-* [Project Nessie](https://github.com/projectnessie/nessie) ⭐ 1,533 | 🐛 182 | 🌐 Java | 📅 2026-11-28 - A transactional Catalog for Data Lakes with Git-like semantics
+* [Datachain](https://github.com/iterative/datachain) ⭐ 2,832 | 🐛 136 | 🌐 Python | 📅 2026-11-30 - A Python-based framework for versioning for unstructured Data
+* [Project Nessie](https://github.com/projectnessie/nessie) ⭐ 1,533 | 🐛 182 | 🌐 Java | 📅 2026-11-29 - A transactional Catalog for Data Lakes with Git-like semantics
 
 ### Data Modeling
 
-* [dbt](https://github.com/dbt-labs/dbt-core) ⭐ 14,225 | 🐛 1,999 | 🌐 Rust | 📅 2026-11-29 - A data modeling and transformation tool for data pipelines
+* [dbt](https://github.com/dbt-labs/dbt-core) ⭐ 14,231 | 🐛 1,999 | 🌐 Rust | 📅 2026-11-30 - A data modeling and transformation tool for data pipelines
 * [SQLMesh](https://github.com/TobikoData/sqlmesh) ⭐ 3,370 | 🐛 311 | 🌐 Python | 📅 2026-11-28 - A data transformation and modeling framework that is backwards compatible with dbt
 
 ### Pipeline Observability
 
-* [Elementry](https://github.com/elementary-data/elementary) ⭐ 2,439 | 🐛 26 | 🌐 HTML | 📅 2026-11-27 - A dbt-native data observability solution to monitor data pipelines
+* [Elementry](https://github.com/elementary-data/elementary) ⭐ 2,439 | 🐛 25 | 🌐 HTML | 📅 2026-11-29 - A dbt-native data observability solution to monitor data pipelines
 
 ## DATA INFRASTRUCTURE
 
 ### Resource Scheduling
 
-* [Kubernetes](https://github.com/kubernetes/kubernetes) ⭐ 129,273 | 🐛 3,247 | 🌐 Go | 📅 2026-11-27 - A production-grade container scheduling and management tool
-* [Apache Yarn](https://github.com/apache/hadoop) ⭐ 15,723 | 🐛 328 | 🌐 Java | 📅 2026-11-28 - The default Resource Scheduler for Apache Hadoop clusters
+* [Kubernetes](https://github.com/kubernetes/kubernetes) ⭐ 129,366 | 🐛 3,259 | 🌐 Go | 📅 2026-11-27 - A production-grade container scheduling and management tool
+* [Apache Yarn](https://github.com/apache/hadoop) ⭐ 15,725 | 🐛 329 | 🌐 Java | 📅 2026-11-29 - The default Resource Scheduler for Apache Hadoop clusters
 * [Apache Mesos](https://github.com/apache/mesos) ⭐ 5,368 | 🐛 11 | 🌐 C++ | 📅 2026-05-15 - A resource scheduling and cluster resource abstraction framework developed by Ph.D. students at UC Berkeley
 * [Apache YuniKorn](https://github.com/apache/yunikorn-core) ⭐ 1,046 | 🐛 30 | 🌐 Go | 📅 2026-11-27 - A light-weight, universal resource scheduler for container orchestrator systems
 * [Docker](https://github.com/docker) - The popular OS-level virtualization and containerization software
@@ -385,114 +385,114 @@ For more information about the above compiled landscape for 2025, please refer t
 ### Security
 
 * [Apache Ranger](https://github.com/apache/ranger) ⭐ 1,091 | 🐛 138 | 🌐 Java | 📅 2026-11-26 - A security and governance platform for Hadoop and other popular services
-* [Kerberos](https://github.com/krb5/krb5) ⭐ 613 | 🐛 46 | 🌐 C | 📅 2026-11-24 - A popular enterprise network authentication protocol
-* [Apache Knox](https://github.com/apache/knox) ⭐ 222 | 🐛 9 | 🌐 Java | 📅 2026-11-26 - A gateway and SSO service for managing access to Hadoop clusters
+* [Kerberos](https://github.com/krb5/krb5) ⭐ 613 | 🐛 47 | 🌐 C | 📅 2026-11-24 - A popular enterprise network authentication protocol
+* [Apache Knox](https://github.com/apache/knox) ⭐ 222 | 🐛 10 | 🌐 Java | 📅 2026-11-26 - A gateway and SSO service for managing access to Hadoop clusters
 
 ### Metrics Store
 
-* [Influxdb](https://github.com/influxdata/influxdb) ⭐ 31,837 | 🐛 2,183 | 🌐 Rust | 📅 2026-11-25 - A scalable datastore for metrics and events
-* [Mimir](https://github.com/grafana/mimir) ⭐ 5,293 | 🐛 995 | 🌐 Go | 📅 2026-11-27 - A scalable long-term metrics storage for Prometheus, developed by Grafana Labs
+* [Influxdb](https://github.com/influxdata/influxdb) ⭐ 31,840 | 🐛 2,182 | 🌐 Rust | 📅 2026-11-25 - A scalable datastore for metrics and events
+* [Mimir](https://github.com/grafana/mimir) ⭐ 5,295 | 🐛 996 | 🌐 Go | 📅 2026-11-30 - A scalable long-term metrics storage for Prometheus, developed by Grafana Labs
 * [OpenTSDB](https://github.com/OpenTSDB/opentsdb) ⭐ 5,065 | 🐛 538 | 🌐 Java | 📅 2024-12-12 - A distributed, scalable Time Series Database written on top of Apache Hbase
 * [M3](https://github.com/m3db/m3) ⭐ 4,910 | 🐛 176 | 🌐 Go | 📅 2026-11-14 - A distributed TSDB and metrics storage and aggregator
 
 ### Observability Framework
 
-* [Prometheus](https://github.com/prometheus/prometheus) ⭐ 67,937 | 🐛 1,184 | 🌐 Go | 📅 2026-11-28 - A popular metric collection and management tool
-* [VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics/) ⭐ 18,237 | 🐛 786 | 🌐 Go | 📅 2026-11-27 - An scalable monitoring solution with a time series database
-* [Zabbix](https://github.com/zabbix/zabbix) ⭐ 6,620 | 🐛 115 | 🌐 Go Template | 📅 2026-11-27 - A real-time infrastructure and application monitoring service
+* [Prometheus](https://github.com/prometheus/prometheus) ⭐ 68,035 | 🐛 1,194 | 🌐 Go | 📅 2026-11-29 - A popular metric collection and management tool
+* [VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics/) ⭐ 18,246 | 🐛 788 | 🌐 Go | 📅 2026-11-29 - An scalable monitoring solution with a time series database
+* [Zabbix](https://github.com/zabbix/zabbix) ⭐ 6,629 | 🐛 115 | 🌐 Go Template | 📅 2026-11-27 - A real-time infrastructure and application monitoring service
 * [ELK](https://www.elastic.co/elastic-stack) - A poular observability stack comprsing of Elasticsearch, Kibana, Beats, and Logstash
 * [Graphite](https://github.com/graphite-project) - An established infrastructure monitoring and observability system
 * [OpenTelemetry](https://github.com/open-telemetry) - A collection of APIs, SDKs, and tools for managing and monitoring metrics
 
 ### Monitoring Dashboard
 
-* [Grafana](https://github.com/grafana/grafana) ⭐ 78,242 | 🐛 3,274 | 🌐 Go | 📅 2026-11-29 - A popular open and composable observability and data visualization platform
-* [Kibana](https://github.com/elastic/kibana) ⭐ 21,396 | 🐛 14,669 | 🌐 TypeScript | 📅 2026-11-28 - The visualistion and search dashboard for Elasticsearch
-* [Redpanda Console](https://github.com/redpanda-data/console) ⭐ 4,355 | 🐛 166 | 🌐 TypeScript | 📅 2026-11-27 - A UI for monitoring and managing Apache Kafka and Redpanda workloads
+* [Grafana](https://github.com/grafana/grafana) ⭐ 78,336 | 🐛 3,269 | 🌐 Go | 📅 2026-11-29 - A popular open and composable observability and data visualization platform
+* [Kibana](https://github.com/elastic/kibana) ⭐ 21,400 | 🐛 14,669 | 🌐 TypeScript | 📅 2026-11-29 - The visualistion and search dashboard for Elasticsearch
+* [Redpanda Console](https://github.com/redpanda-data/console) ⭐ 4,356 | 🐛 166 | 🌐 TypeScript | 📅 2026-11-27 - A UI for monitoring and managing Apache Kafka and Redpanda workloads
 
 ### Log & Metrics Pipeline
 
-* [Vector](https://github.com/vectordotdev/vector) ⭐ 22,998 | 🐛 2,598 | 🌐 Rust | 📅 2026-11-28 - A  high-performance, end-to-end (agent & aggregator) observability data pipeline
+* [Vector](https://github.com/vectordotdev/vector) ⭐ 23,011 | 🐛 2,597 | 🌐 Rust | 📅 2026-11-29 - A  high-performance, end-to-end (agent & aggregator) observability data pipeline
 * [StatsD](https://github.com/statsd/statsd) ⭐ 18,074 | 🐛 94 | 🌐 JavaScript | 📅 2025-05-20 | ⚠️ Inactive | - A network daemon for collection, aggregation and routing of metrics
-* [Telegraf](https://github.com/influxdata/telegraf) ⭐ 17,924 | 🐛 431 | 🌐 Go | 📅 2026-11-27 - A plugin-driven server agent for collecting & reporting metrics developed by Influxdata
-* [Logstash](https://github.com/elastic/logstash) ⭐ 14,983 | 🐛 2,259 | 🌐 Java | 📅 2026-11-26 - A server-side log and metric transport and processor, as part of the ELK stack
-* [Fluentd](https://github.com/fluent/fluentd) ⭐ 13,627 | 🐛 134 | 🌐 Ruby | 📅 2026-11-27 - A metric collection, buffering and router service
-* [Fluent Bit](https://github.com/fluent/fluent-bit) ⭐ 8,214 | 🐛 892 | 🌐 C | 📅 2026-11-29 - A fast log processor and forwarder, and part of the Fluentd ecosystem
+* [Telegraf](https://github.com/influxdata/telegraf) ⭐ 17,928 | 🐛 432 | 🌐 Go | 📅 2026-11-27 - A plugin-driven server agent for collecting & reporting metrics developed by Influxdata
+* [Logstash](https://github.com/elastic/logstash) ⭐ 14,984 | 🐛 2,259 | 🌐 Java | 📅 2026-11-29 - A server-side log and metric transport and processor, as part of the ELK stack
+* [Fluentd](https://github.com/fluent/fluentd) ⭐ 13,628 | 🐛 145 | 🌐 Ruby | 📅 2026-11-29 - A metric collection, buffering and router service
+* [Fluent Bit](https://github.com/fluent/fluent-bit) ⭐ 8,218 | 🐛 889 | 🌐 C | 📅 2026-11-29 - A fast log processor and forwarder, and part of the Fluentd ecosystem
 
 ### Cost Management
 
-* [OpenCost](https://github.com/opencost/opencost) ⭐ 6,836 | 🐛 385 | 🌐 Go | 📅 2026-11-25 - Cost monitoring for Kubernetes workloads and cloud costs
+* [OpenCost](https://github.com/opencost/opencost) ⭐ 6,837 | 🐛 386 | 🌐 Go | 📅 2026-11-25 - Cost monitoring for Kubernetes workloads and cloud costs
 
 ## METADATA MANAGEMENT
 
 ### Metadata Platform
 
-* [Open Metadata](https://github.com/open-metadata/OpenMetadata) ⭐ 15,900 | 🐛 912 | 🌐 TypeScript | 📅 2026-11-28 - A unified platform for discovery and governance, using a central metadata repository
-* [DataHub](https://github.com/datahub-project/datahub) ⭐ 13,031 | 🐛 1,488 | 🌐 Python | 📅 2026-11-29 - A metadata platform for the modern data stack developed at Netflix
-* [ckan](https://github.com/ckan/ckan) ⭐ 5,169 | 🐛 869 | 🌐 Python | 📅 2026-11-25 - A data management system  for cataloging, managing and accessing data
+* [Open Metadata](https://github.com/open-metadata/OpenMetadata) ⭐ 15,911 | 🐛 914 | 🌐 TypeScript | 📅 2026-11-29 - A unified platform for discovery and governance, using a central metadata repository
+* [DataHub](https://github.com/datahub-project/datahub) ⭐ 13,037 | 🐛 1,488 | 🌐 Python | 📅 2026-11-30 - A metadata platform for the modern data stack developed at Netflix
+* [ckan](https://github.com/ckan/ckan) ⭐ 5,170 | 🐛 869 | 🌐 Python | 📅 2026-11-25 - A data management system  for cataloging, managing and accessing data
 * [Amundsen](https://github.com/amundsen-io/amundsen) ⚠️ Archived - A data discovery and metadata engine developed by Lyft engineers
 * [Marquez](https://github.com/MarquezProject/marquez) ⭐ 2,316 | 🐛 258 | 🌐 Java | 📅 2026-11-23 - A metadata service for the collection, aggregation, and visualization of metadata
-* [Apache Atlas](https://github.com/apache/atlas) ⭐ 2,164 | 🐛 168 | 🌐 Java | 📅 2026-11-27 - A data observability platform for Apache Hadoop ecosystem
+* [Apache Atlas](https://github.com/apache/atlas) ⭐ 2,164 | 🐛 169 | 🌐 Java | 📅 2026-11-27 - A data observability platform for Apache Hadoop ecosystem
 * [ODD Platform](https://github.com/opendatadiscovery/odd-platform) ⭐ 1,442 | 🐛 148 | 🌐 Java | 📅 2026-10-19 - A data discovery and observability platform
 
 ### Open Standards
 
-* [Open Metadata](https://github.com/open-metadata/OpenMetadata) ⭐ 15,900 | 🐛 912 | 🌐 TypeScript | 📅 2026-11-28 - A unified metadata platform providing open stadards for managing metadata
-* [Open Lineage](https://github.com/OpenLineage/OpenLineage) ⭐ 2,791 | 🐛 419 | 🌐 Java | 📅 2026-11-28 - An open standard for lineage metadata collection
-* [Egeria](https://github.com/odpi/egeria) ⭐ 924 | 🐛 22 | 🌐 Java | 📅 2026-11-28 - Open metadata and governance standards to facilitate metadata exchange
+* [Open Metadata](https://github.com/open-metadata/OpenMetadata) ⭐ 15,911 | 🐛 914 | 🌐 TypeScript | 📅 2026-11-29 - A unified metadata platform providing open stadards for managing metadata
+* [Open Lineage](https://github.com/OpenLineage/OpenLineage) ⭐ 2,793 | 🐛 423 | 🌐 Java | 📅 2026-11-29 - An open standard for lineage metadata collection
+* [Egeria](https://github.com/odpi/egeria) ⭐ 924 | 🐛 23 | 🌐 Java | 📅 2026-11-29 - Open metadata and governance standards to facilitate metadata exchange
 
 ### Schema & Catalog Service
 
-* [Hive Metastore](https://github.com/apache/hive) ⭐ 6,037 | 🐛 124 | 🌐 Java | 📅 2026-11-26 - A popular schema management and metastore service as part of the Apache hive project
+* [Hive Metastore](https://github.com/apache/hive) ⭐ 6,037 | 🐛 123 | 🌐 Java | 📅 2026-11-26 - A popular schema management and metastore service as part of the Apache hive project
 * [Unity Catalog](https://github.com/unitycatalog/unitycatalog) ⭐ 3,593 | 🐛 554 | 🌐 Java | 📅 2026-11-26 - A Universal catalog for Data Lakehouse formats and other data/AI assets
-* [Apache Gravitino](https://github.com/apache/gravitino) ⭐ 3,439 | 🐛 912 | 🌐 Java | 📅 2026-11-27 - A geo-distributed and federated open data catalog
-* [Confluent Schema Registry](https://github.com/confluentinc/schema-registry) ⭐ 2,473 | 🐛 381 | 🌐 Java | 📅 2026-11-28 - A schema registry for Kafka, developed by Confluent
-* [Apache Polaris](https://github.com/apache/polaris) ⭐ 2,129 | 🐛 455 | 🌐 Java | 📅 2026-11-28 - An interoperable, open source catalog for Apache Iceberg
-* [Lakekeeper](https://github.com/lakekeeper/lakekeeper) ⭐ 1,528 | 🐛 111 | 🌐 Rust | 📅 2026-11-28 - A Rust native Apache Iceberg REST Catalog
+* [Apache Gravitino](https://github.com/apache/gravitino) ⭐ 3,443 | 🐛 907 | 🌐 Java | 📅 2026-11-29 - A geo-distributed and federated open data catalog
+* [Confluent Schema Registry](https://github.com/confluentinc/schema-registry) ⭐ 2,473 | 🐛 381 | 🌐 Java | 📅 2026-11-30 - A schema registry for Kafka, developed by Confluent
+* [Apache Polaris](https://github.com/apache/polaris) ⭐ 2,129 | 🐛 453 | 🌐 Java | 📅 2026-11-29 - An interoperable, open source catalog for Apache Iceberg
+* [Lakekeeper](https://github.com/lakekeeper/lakekeeper) ⭐ 1,530 | 🐛 110 | 🌐 Rust | 📅 2026-11-29 - A Rust native Apache Iceberg REST Catalog
 
 ## ANALYTICS & VISUALISATION
 
 ### BI & Dashboard
 
-* [Apache Superset](https://github.com/apache/superset) ⭐ 75,728 | 🐛 633 | 🌐 Python | 📅 2026-11-28 - A poular open source data visualization and data exploration platform
-* [Metabase](https://github.com/metabase/metabase) ⭐ 50,655 | 🐛 4,968 | 🌐 Clojure | 📅 2026-11-29 - A simple data visualisation and exploration dashboard
-* [Redash](https://github.com/getredash/redash) ⭐ 28,911 | 🐛 785 | 🌐 TypeScript | 📅 2026-11-25 - A tool to explore, query, visualize, and share data with many data source connectors
-* [Lightdash](https://github.com/lightdash/lightdash) ⭐ 6,259 | 🐛 1,138 | 🌐 TypeScript | 📅 2026-11-29 - A self-service BI to turn dbt project into a full-stack BI platform
+* [Apache Superset](https://github.com/apache/superset) ⭐ 75,741 | 🐛 638 | 🌐 Python | 📅 2026-11-29 - A poular open source data visualization and data exploration platform
+* [Metabase](https://github.com/metabase/metabase) ⭐ 50,669 | 🐛 4,950 | 🌐 Clojure | 📅 2026-11-30 - A simple data visualisation and exploration dashboard
+* [Redash](https://github.com/getredash/redash) ⭐ 28,913 | 🐛 785 | 🌐 TypeScript | 📅 2026-11-25 - A tool to explore, query, visualize, and share data with many data source connectors
+* [Lightdash](https://github.com/lightdash/lightdash) ⭐ 6,261 | 🐛 1,121 | 🌐 TypeScript | 📅 2026-11-30 - A self-service BI to turn dbt project into a full-stack BI platform
 
 ## BI as Code (Web App)
 
-* [Streamlit](https://github.com/streamlit/streamlit) ⭐ 46,542 | 🐛 1,214 | 🌐 Python | 📅 2026-11-28 - A python tool to package and share data as web apps
-* [dash](https://github.com/plotly/dash) ⭐ 24,512 | 🐛 411 | 🌐 Python | 📅 2026-11-27 - A Python framework for building ML & data science web apps
-* [Evidence](https://github.com/evidence-dev/evidence) ⭐ 7,153 | 🐛 44 | 🌐 TypeScript | 📅 2026-11-27 - A tool to build interactive data visualizations in pure SQL and markdown
+* [Streamlit](https://github.com/streamlit/streamlit) ⭐ 46,561 | 🐛 1,214 | 🌐 Python | 📅 2026-11-29 - A python tool to package and share data as web apps
+* [dash](https://github.com/plotly/dash) ⭐ 24,513 | 🐛 413 | 🌐 Python | 📅 2026-11-27 - A Python framework for building ML & data science web apps
+* [Evidence](https://github.com/evidence-dev/evidence) ⭐ 7,154 | 🐛 44 | 🌐 TypeScript | 📅 2026-11-29 - A tool to build interactive data visualizations in pure SQL and markdown
 * [Mercury](https://github.com/mljar/mercury) ⭐ 4,358 | 🐛 4 | 🌐 Python | 📅 2026-10-26 - A tool to convert Jupyter Notebooks to web apps
-* [Vizro](https://github.com/mckinsey/vizro) ⭐ 3,826 | 🐛 4 | 🌐 Python | 📅 2026-11-26 - A toolkit for creating modular data visualization applications
+* [Vizro](https://github.com/mckinsey/vizro) ⭐ 3,825 | 🐛 4 | 🌐 Python | 📅 2026-11-26 - A toolkit for creating modular data visualization applications
 * [Quary](https://github.com/quarylabs/quary) ⭐ 2,391 | 🐛 46 | 🌐 Rust | 📅 2026-11-23 - A code-based BI solution
 
 ### Query & Collaboration
 
 * [IPython](https://github.com/ipython/ipython) ⭐ 16,815 | 🐛 1,272 | 🌐 Python | 📅 2026-11-23 - An enhanced interactive Python shell for data analysis
-* [Jupyter](https://github.com/jupyter/notebook) ⭐ 13,487 | 🐛 1,888 | 🌐 Jupyter Notebook | 📅 2026-11-23 - A popular interactive web-based notebook application
-* [Datasette](https://github.com/simonw/datasette) ⭐ 11,694 | 🐛 641 | 🌐 Python | 📅 2026-11-28 - A tool for exploring and publishing data
-* [Apache Zeppelin](https://github.com/apache/zeppelin) ⭐ 6,671 | 🐛 69 | 🌐 Java | 📅 2026-11-28 - A web-base Notebook for interactive data analytics and collaboration for Hadoop
+* [Jupyter](https://github.com/jupyter/notebook) ⭐ 13,489 | 🐛 1,890 | 🌐 Jupyter Notebook | 📅 2026-11-23 - A popular interactive web-based notebook application
+* [Datasette](https://github.com/simonw/datasette) ⭐ 11,705 | 🐛 646 | 🌐 Python | 📅 2026-11-30 - A tool for exploring and publishing data
+* [Apache Zeppelin](https://github.com/apache/zeppelin) ⭐ 6,671 | 🐛 85 | 🌐 Java | 📅 2026-11-28 - A web-base Notebook for interactive data analytics and collaboration for Hadoop
 * [Querybook](https://github.com/pinterest/querybook) ⭐ 2,303 | 🐛 245 | 🌐 TypeScript | 📅 2026-11-02 - A simple query and notebook UI developed by Pinterest
 * [Hue](https://github.com/cloudera/hue) ⭐ 1,410 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-27 - A query and data exploration tool with Hadoop ecosystem support, developed by Cloudera
 
 ### MPP Query Engine
 
-* [Presto](https://github.com/prestodb/presto) ⭐ 16,776 | 🐛 3,023 | 🌐 Java | 📅 2026-11-26 - A distributed SQL query engine for big data
-* [Trino](https://github.com/trinodb/trino) ⭐ 13,553 | 🐛 2,808 | 🌐 Java | 📅 2026-11-28 - The former PrestoSQL distributed SQL query engine
-* [Apache Hive](https://github.com/apache/hive) ⭐ 6,037 | 🐛 124 | 🌐 Java | 📅 2026-11-26 - A data warehousing and MPP engine on top of Hadoop
-* [DataFusion Ballista](https://github.com/apache/datafusion-ballista) ⭐ 2,183 | 🐛 170 | 🌐 Rust | 📅 2026-11-26 - A distributed query execution engine based on Apache DataFusion
+* [Presto](https://github.com/prestodb/presto) ⭐ 16,777 | 🐛 3,024 | 🌐 Java | 📅 2026-11-26 - A distributed SQL query engine for big data
+* [Trino](https://github.com/trinodb/trino) ⭐ 13,554 | 🐛 2,817 | 🌐 Java | 📅 2026-11-30 - The former PrestoSQL distributed SQL query engine
+* [Apache Hive](https://github.com/apache/hive) ⭐ 6,037 | 🐛 123 | 🌐 Java | 📅 2026-11-26 - A data warehousing and MPP engine on top of Hadoop
+* [DataFusion Ballista](https://github.com/apache/datafusion-ballista) ⭐ 2,184 | 🐛 167 | 🌐 Rust | 📅 2026-11-29 - A distributed query execution engine based on Apache DataFusion
 * [Apache Drill](https://github.com/apache/drill) ⭐ 2,025 | 🐛 129 | 🌐 Java | 📅 2026-11-24 - A distributed MPP query engine against NoSQL and Hadoop data storage systems
-* [Apache Implala](https://github.com/apache/impala) ⭐ 1,296 | 🐛 9 | 🌐 C++ | 📅 2026-11-27 - A MPP engine mainly for Hadoop clusters, developed by Cloudera
+* [Apache Implala](https://github.com/apache/impala) ⭐ 1,296 | 🐛 9 | 🌐 C++ | 📅 2026-11-29 - A MPP engine mainly for Hadoop clusters, developed by Cloudera
 
 ### Semantic & Middleware Layer
 
-* [Cube](https://github.com/cube-js/cube) ⭐ 21,312 | 🐛 1,239 | 🌐 Rust | 📅 2026-11-29 - A semantic layer for building data applications supporting popular databse engines
-* [Alluxio](https://github.com/Alluxio/alluxio) ⭐ 7,266 | 🐛 1,066 | 🌐 Java | 📅 2026-09-01 - A data orchestration and virtual distributed storage system
-* [Apache OpenDAL](https://github.com/apache/opendal) ⭐ 5,510 | 🐛 101 | 🌐 Rust | 📅 2026-11-28 - An open data access Llyer that enables seamless interaction with diverse storage services
-* [Apache Linkis](https://github.com/apache/linkis) ⭐ 3,413 | 🐛 199 | 🌐 Java | 📅 2026-11-27 - A computation middleware to facilitate connection and orchestration between applications and data engines
-* [Apache Gluten](https://github.com/apache/incubator-gluten) ⭐ 1,631 | 🐛 1,175 | 🌐 Scala | 📅 2026-11-27 - A middle layer for offloading JVM-based SQL engines execution to native engines
+* [Cube](https://github.com/cube-js/cube) ⭐ 21,313 | 🐛 1,244 | 🌐 Rust | 📅 2026-11-30 - A semantic layer for building data applications supporting popular databse engines
+* [Alluxio](https://github.com/Alluxio/alluxio) ⭐ 7,266 | 🐛 1,065 | 🌐 Java | 📅 2026-09-01 - A data orchestration and virtual distributed storage system
+* [Apache OpenDAL](https://github.com/apache/opendal) ⭐ 5,511 | 🐛 110 | 🌐 Rust | 📅 2026-11-30 - An open data access Llyer that enables seamless interaction with diverse storage services
+* [Apache Linkis](https://github.com/apache/linkis) ⭐ 3,413 | 🐛 200 | 🌐 Java | 📅 2026-11-27 - A computation middleware to facilitate connection and orchestration between applications and data engines
+* [Apache Gluten](https://github.com/apache/incubator-gluten) ⭐ 1,631 | 🐛 1,177 | 🌐 Scala | 📅 2026-11-27 - A middle layer for offloading JVM-based SQL engines execution to native engines
 
 ### Data Sharing
 
@@ -502,39 +502,39 @@ For more information about the above compiled landscape for 2025, please refer t
 
 ### Vector Storage
 
-* [milvus](https://github.com/milvus-io/milvus) ⭐ 46,755 | 🐛 1,563 | 🌐 Go | 📅 2026-11-28 -  A cloud-native vector database, storage for AI applications
-* [qdrant](https://github.com/qdrant/qdrant) ⭐ 35,753 | 🐛 891 | 🌐 Rust | 📅 2026-11-28 - A high-performance, scalable Vector database for AI
-* [chroma](https://github.com/chroma-core/chroma) ⭐ 29,802 | 🐛 1,003 | 🌐 Rust | 📅 2026-11-28 - An AI-native embedding database for building LLM apps
-* [pgvector](https://github.com/pgvector/pgvector) ⭐ 23,857 | 🐛 23 | 🌐 C | 📅 2026-11-29 - A vector similarity search as a Postgres extension
-* [weaviate](https://github.com/weaviate/weaviate) ⭐ 16,971 | 🐛 905 | 🌐 Go | 📅 2026-11-28 - A scalable, cloud-native supporting storage of both objects and vectors
-* [LanceDB](https://github.com/lancedb/lancedb) ⭐ 12,001 | 🐛 669 | 🌐 Rust | 📅 2026-11-28 - A serverless vector database for AI applications written in Rust
+* [milvus](https://github.com/milvus-io/milvus) ⭐ 46,755 | 🐛 1,556 | 🌐 Go | 📅 2026-11-30 -  A cloud-native vector database, storage for AI applications
+* [qdrant](https://github.com/qdrant/qdrant) ⭐ 35,764 | 🐛 894 | 🌐 Rust | 📅 2026-11-29 - A high-performance, scalable Vector database for AI
+* [chroma](https://github.com/chroma-core/chroma) ⭐ 29,805 | 🐛 1,004 | 🌐 Rust | 📅 2026-11-28 - An AI-native embedding database for building LLM apps
+* [pgvector](https://github.com/pgvector/pgvector) ⭐ 23,866 | 🐛 22 | 🌐 C | 📅 2026-11-29 - A vector similarity search as a Postgres extension
+* [weaviate](https://github.com/weaviate/weaviate) ⭐ 16,972 | 🐛 906 | 🌐 Go | 📅 2026-11-29 - A scalable, cloud-native supporting storage of both objects and vectors
+* [LanceDB](https://github.com/lancedb/lancedb) ⭐ 12,001 | 🐛 697 | 🌐 Rust | 📅 2026-11-29 - A serverless vector database for AI applications written in Rust
 * [deeplake](https://github.com/activeloopai/deeplake) ⭐ 9,274 | 🐛 64 | 🌐 C++ | 📅 2026-05-21 -  A storage format optimized AI database for deep-learning applications
-* [Vespa](https://github.com/vespa-engine/vespa) ⭐ 7,203 | 🐛 272 | 🌐 Java | 📅 2026-11-28 - A storage to organize vectors, tensors, text and structured data
+* [Vespa](https://github.com/vespa-engine/vespa) ⭐ 7,203 | 🐛 282 | 🌐 Java | 📅 2026-11-29 - A storage to organize vectors, tensors, text and structured data
 * [marqo](https://github.com/marqo-ai/marqo) ⚠️ Archived - An end-to-end vector search engine for both text and images
 * [vald](https://github.com/vdaas/vald) ⭐ 1,735 | 🐛 152 | 🌐 Go | 📅 2026-11-29 - A scalable distributed approximate nearest neighbor (ANN) dense vector search engine
 
 ### MLOps
 
-* [RAY](https://github.com/ray-project/ray) ⭐ 44,400 | 🐛 3,896 | 🌐 Python | 📅 2026-11-28 - A unified framework for scaling AI and Python applications
-* [mlflow](https://github.com/mlflow/mlflow) ⭐ 29,007 | 🐛 2,307 | 🌐 Python | 📅 2026-11-28 - A a platform to streamline machine learning development and lifecycle management
+* [RAY](https://github.com/ray-project/ray) ⭐ 44,408 | 🐛 3,920 | 🌐 Python | 📅 2026-11-29 - A unified framework for scaling AI and Python applications
+* [mlflow](https://github.com/mlflow/mlflow) ⭐ 29,020 | 🐛 2,299 | 🌐 Python | 📅 2026-11-30 - A a platform to streamline machine learning development and lifecycle management
 * [Jina](https://github.com/jina-ai/jina) ⭐ 21,850 | 🐛 25 | 🌐 Python | 📅 2025-03-24 - A tool to build multimodal AI applications with cloud-native stack
-* [kubeflow](https://github.com/kubeflow/kubeflow) ⭐ 15,982 | 🐛 1 | 📅 2026-09-30 - A cloud-native platform for ML operations - pipelines, training and deployment
+* [kubeflow](https://github.com/kubeflow/kubeflow) ⭐ 15,983 | 🐛 1 | 📅 2026-09-30 - A cloud-native platform for ML operations - pipelines, training and deployment
 * [NNI](https://github.com/microsoft/nni) ⚠️ Archived | ⛔️ Archived | - An autoML toolkit for automate machine learning lifecycle, from Microsoft
-* [Kedro](https://github.com/kedro-org/kedro) ⭐ 11,065 | 🐛 131 | 🌐 Python | 📅 2026-11-28 - A toolbox and framework for building production-ready data science and ML workflows
-* [SkyPilot](https://github.com/skypilot-org/skypilot) ⭐ 10,900 | 🐛 566 | 🌐 Python | 📅 2026-11-28 - A framework for running LLMs, AI, and batch jobs on any cloud
-* [Metaflow](https://github.com/Netflix/metaflow) ⭐ 10,367 | 🐛 538 | 🌐 Python | 📅 2026-11-19 - A tool to build and manage ML/AI, and data science projects, developed at Netflix
-* [BentoML](https://github.com/bentoml/BentoML) ⭐ 8,950 | 🐛 284 | 🌐 Python | 📅 2026-11-17 - A framework for building reliable and scalable AI applications
-* [Pachyderm](https://github.com/pachyderm/pachyderm) ⭐ 6,310 | 🐛 939 | 🌐 Go | 📅 2025-02-03 - A calable ML and Data Science data processing workflow management platform
-* [Determined AI](https://github.com/determined-ai/determined) ⭐ 3,244 | 🐛 107 | 🌐 Go | 📅 2025-03-20 - An ML platform that simplifies distributed training, tuning and experiment tracking
+* [Kedro](https://github.com/kedro-org/kedro) ⭐ 11,066 | 🐛 131 | 🌐 Python | 📅 2026-11-28 - A toolbox and framework for building production-ready data science and ML workflows
+* [SkyPilot](https://github.com/skypilot-org/skypilot) ⭐ 10,903 | 🐛 573 | 🌐 Python | 📅 2026-11-28 - A framework for running LLMs, AI, and batch jobs on any cloud
+* [Metaflow](https://github.com/Netflix/metaflow) ⭐ 10,368 | 🐛 539 | 🌐 Python | 📅 2026-11-19 - A tool to build and manage ML/AI, and data science projects, developed at Netflix
+* [BentoML](https://github.com/bentoml/BentoML) ⭐ 8,952 | 🐛 289 | 🌐 Python | 📅 2026-11-17 - A framework for building reliable and scalable AI applications
+* [Pachyderm](https://github.com/pachyderm/pachyderm) ⭐ 6,311 | 🐛 939 | 🌐 Go | 📅 2025-02-03 - A calable ML and Data Science data processing workflow management platform
+* [Determined AI](https://github.com/determined-ai/determined) ⭐ 3,245 | 🐛 107 | 🌐 Go | 📅 2025-03-20 - An ML platform that simplifies distributed training, tuning and experiment tracking
 
 ### LLMOps
 
-* [Dify](https://github.com/langgenius/dify) ⭐ 162,066 | 🐛 1,335 | 🌐 Python | 📅 2026-11-29 - LLM development platform nwith AI workflow, RAG pipeline and model management
-* [vLLM](https://github.com/vllm-project/vllm) ⭐ 97,777 | 🐛 11,293 | 🌐 Python | 📅 2026-11-28 - A high-throughput and memory-efficient inference and serving engine for LLMs
-* [Cognee](https://github.com/topoteretes/cognee) ⭐ 33,695 | 🐛 1,125 | 🌐 Python | 📅 2026-11-28 - LLM Memory Engine for implementing LLM Workflows
-* [Haystack](https://github.com/deepset-ai/haystack) ⭐ 27,128 | 🐛 192 | 🌐 Python | 📅 2026-11-27 - AI orchestration framework to build customizable, production-ready LLM applications
+* [Dify](https://github.com/langgenius/dify) ⭐ 162,120 | 🐛 1,347 | 🌐 Python | 📅 2026-11-30 - LLM development platform nwith AI workflow, RAG pipeline and model management
+* [vLLM](https://github.com/vllm-project/vllm) ⭐ 97,839 | 🐛 11,391 | 🌐 Python | 📅 2026-11-29 - A high-throughput and memory-efficient inference and serving engine for LLMs
+* [Cognee](https://github.com/topoteretes/cognee) ⭐ 33,721 | 🐛 1,141 | 🌐 Python | 📅 2026-11-30 - LLM Memory Engine for implementing LLM Workflows
+* [Haystack](https://github.com/deepset-ai/haystack) ⭐ 27,131 | 🐛 199 | 🌐 Python | 📅 2026-11-27 - AI orchestration framework to build customizable, production-ready LLM applications
 * [Superduper](https://github.com/superduper-io/superduper) ⭐ 5,326 | 🐛 36 | 🌐 Python | 📅 2025-09-01 - a Python based framework for building AI-data workflows and applications
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
